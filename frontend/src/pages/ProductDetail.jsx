@@ -3,8 +3,45 @@ import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { toast } from "sonner";
 import { FadeUp, Page, EASE, Breadcrumb } from "@/components/Reveal";
+import Seo from "@/components/Seo";
 import { categoryLabel, products } from "@/data/products";
 import { lifestyleLabel } from "@/data/lifestyles";
+
+const BASE_URL = "https://www.theharvesttheory.com";
+
+function productJsonLd(p) {
+  const priceMatch = p.price ? p.price.replace(/[^\d.]/g, "") : null;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        name: p.name,
+        description: p.description,
+        image: `${BASE_URL}${p.image}`,
+        brand: { "@type": "Brand", name: "The Harvest Theory" },
+        category: p.category,
+        ...(priceMatch && {
+          offers: {
+            "@type": "Offer",
+            price: priceMatch,
+            priceCurrency: "INR",
+            availability: "https://schema.org/InStock",
+            url: `${BASE_URL}/products/${p.slug}`,
+          },
+        }),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+          { "@type": "ListItem", position: 2, name: "Products", item: `${BASE_URL}/products` },
+          { "@type": "ListItem", position: 3, name: p.name },
+        ],
+      },
+    ],
+  };
+}
 
 function DetailRow({ label, children, testid }) {
   return (
@@ -40,6 +77,13 @@ export default function ProductDetail() {
 
   return (
     <Page className="limewash">
+      <Seo
+        title={`${p.name} — The Harvest Theory`}
+        description={p.tagline ? `${p.tagline} ${p.description}`.slice(0, 160) : p.description.slice(0, 160)}
+        image={`${BASE_URL}${p.image}`}
+        canonical={`${BASE_URL}/products/${p.slug}`}
+        jsonLd={productJsonLd(p)}
+      />
       <article data-testid="product-detail">
         <div className="mx-auto max-w-[1500px] px-6 pt-28 md:px-10 md:pt-36 lg:px-16">
           <FadeUp y={12}>

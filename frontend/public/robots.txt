@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Sitemap: https://www.theharvesttheory.com/sitemap.xml
 
 User-agent: Googlebot
 User-agent: Bingbot

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeUp, MaskedLines, Page, Breadcrumb } from "@/components/Reveal";
 import Interlude from "@/components/Interlude";
+import Seo from "@/components/Seo";
 
 const PILLARS = [
   {
@@ -57,6 +58,11 @@ const TRUST = [
 export default function Approach() {
   return (
     <Page className="limewash">
+      <Seo
+        title="Our Approach — The Harvest Theory"
+        description="How we source, formulate and craft every product — from ingredient selection to final formulation. Quality at The Harvest Theory is not a standard; it is earned at every step."
+        canonical="https://www.theharvesttheory.com/approach"
+      />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">
         <FadeUp y={12}>
           <Breadcrumb items={[{ to: "/", label: "Home" }, { label: "Our Approach" }]} />
