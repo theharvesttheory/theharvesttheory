@@ -33,4 +33,7 @@ export const apiDeleteProduct = (slug) =>
   });
 
 export const apiSeedProducts = () =>
-  fetch(`${BASE}/api/products/seed`, { method: 'POST' }).then((r) => r.json());
+  fetch(`${BASE}/api/products/seed`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+  }).then((r) => r.json());
