@@ -12,6 +12,7 @@ from routes.newsletter import router as newsletter_router
 from middleware import PublicBoundaryMiddleware, RuntimeCORSMiddleware
 from errors import register_handlers
 from routes.enquiries import router as enquiry_router
+from routes.products import router as products_router
 
 def create_app(settings=None, repository_factory=None, provider_factory=None, clock=None):
     @asynccontextmanager
@@ -53,6 +54,7 @@ def create_app(settings=None, repository_factory=None, provider_factory=None, cl
     app.add_middleware(RuntimeCORSMiddleware,settings_getter=lambda:app.state.settings)
     register_handlers(app)
     app.include_router(enquiry_router)
+    app.include_router(products_router)
     app.include_router(newsletter_router)
     app.include_router(health_router)
     return app
