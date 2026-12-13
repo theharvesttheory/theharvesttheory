@@ -256,7 +256,7 @@ export default function AdminProducts() {
   };
 
   return (
-    <div style={{ minHeight: "100vh", background: "#f7f6f2", fontFamily: "system-ui, sans-serif", padding: "40px 24px" }}>
+    <div style={{ minHeight: "100vh", background: "#f7f6f2", fontFamily: "system-ui, sans-serif", padding: "140px 24px 40px" }}>
       <div style={{ maxWidth: 1100, margin: "0 auto" }}>
         {/* Header */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 28, flexWrap: "wrap", gap: 12 }}>
