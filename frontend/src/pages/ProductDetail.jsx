@@ -1,10 +1,12 @@
+import { useState, useEffect } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { toast } from "sonner";
 import { FadeUp, Page, EASE, Breadcrumb } from "@/components/Reveal";
-import { categoryLabel, products } from "@/data/products";
+import { categoryLabel, products as staticProducts } from "@/data/products";
 import { lifestyleLabel } from "@/data/lifestyles";
+import { apiFetchProducts } from "@/api/products";
 
 function DetailRow({ label, children, testid }) {
   return (
@@ -32,9 +34,20 @@ function ListRow({ items }) {
 
 export default function ProductDetail() {
   const { slug } = useParams();
+  const [products, setProducts] = useState(staticProducts);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    apiFetchProducts()
+      .then((data) => { if (data.length > 0) setProducts(data); })
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
   const idx = products.findIndex((p) => p.slug === slug);
-  if (idx === -1) return <Navigate to="/products" replace />;
+  if (!loading && idx === -1) return <Navigate to="/products" replace />;
   const p = products[idx];
+  if (!p) return null;
   const prev = products[(idx - 1 + products.length) % products.length];
   const next = products[(idx + 1) % products.length];
 

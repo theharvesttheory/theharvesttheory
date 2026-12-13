@@ -1,17 +1,26 @@
+import { useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FadeUp, MaskedLines, Page, EASE, Breadcrumb } from "@/components/Reveal";
 import Interlude from "@/components/Interlude";
 import { HERO_WORDS, FEATURED_SLUGS, PRODUCT_BREAKS } from "@/data/site";
 import ProductCard from "@/components/ProductCard";
-import { products, categories } from "@/data/products";
+import { products as staticProducts, categories } from "@/data/products";
 import { lifestyles } from "@/data/lifestyles";
+import { apiFetchProducts } from "@/api/products";
 
 export default function Products() {
   const [params, setParams] = useSearchParams();
+  const [products, setProducts] = useState(staticProducts);
   const mode = params.get("mode") === "lifestyle" ? "lifestyle" : "category";
   const activeCat = params.get("cat") || "all";
   const activeLife = params.get("life") || "all";
+
+  useEffect(() => {
+    apiFetchProducts()
+      .then((data) => { if (data.length > 0) setProducts(data); })
+      .catch(() => {});
+  }, []);
 
   const update = (key, val) => {
     const next = new URLSearchParams(params);
