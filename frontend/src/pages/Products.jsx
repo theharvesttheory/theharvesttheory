@@ -7,6 +7,7 @@ import { HERO_WORDS, FEATURED_SLUGS, PRODUCT_BREAKS } from "@/data/site";
 import ProductCard from "@/components/ProductCard";
 import { products as staticProducts, categories } from "@/data/products";
 import { lifestyles } from "@/data/lifestyles";
+import Seo from "@/components/Seo";
 import { apiFetchProducts } from "@/api/products";
 
 export default function Products() {
@@ -53,6 +54,11 @@ export default function Products() {
 
   return (
     <Page className="limewash">
+      <Seo
+        title="Products — The Harvest Theory"
+        description="Explore our full pantry — botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods. Grown well, formulated with intent."
+        canonical="https://www.theharvesttheory.com/products"
+      />
       <header className="relative overflow-hidden mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">
         <img
           src="/images/editorial/preloader-ingredients.jpg"

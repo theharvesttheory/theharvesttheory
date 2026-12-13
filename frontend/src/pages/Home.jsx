@@ -10,6 +10,7 @@ import { products, categories } from "@/data/products";
 import { lifestyles } from "@/data/lifestyles";
 import { HERO_WORDS, FEATURED_SLUGS } from "@/data/site";
 import { useIntro } from "@/context/app";
+import Seo from "@/components/Seo";
 
 const APPROACH = [
   {
@@ -531,6 +532,11 @@ function FinalCta() {
 export default function Home() {
   return (
     <Page className="limewash">
+      <Seo
+        title="The Harvest Theory — Nourishment, by intent"
+        description="A premium food and wellness house from India. Botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods — thoughtfully formulated."
+        canonical="https://www.theharvesttheory.com/"
+      />
       <Hero />
       <Marquee />
       <ExploreProducts />

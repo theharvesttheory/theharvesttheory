@@ -6,6 +6,7 @@ import { CONTACT_TYPES } from "@/data/contact-options";
 import IntakeChallenge from "@/components/IntakeChallenge";
 import contract from "@/data/intake-contract.json";
 import { submitEnquiry, requestIdentity } from "@/lib/intakeApi";
+import Seo from "@/components/Seo";
 
 function Field({ f, value, onChange, invalid, disabled }) {
   const id = `contact-field-${f.id}`;
@@ -127,6 +128,11 @@ export default function Contact() {
 
   return (
     <Page className="limewash">
+      <Seo
+        title="Contact — The Harvest Theory"
+        description="Get in touch with The Harvest Theory — product orders, retail and distribution, corporate gifting, export, collaborations, press and wholesale enquiries welcome."
+        canonical="https://www.theharvesttheory.com/contact"
+      />
       <div className="mx-auto grid max-w-[1500px] gap-16 px-6 pt-32 pb-28 md:px-10 md:pt-40 lg:grid-cols-12 lg:px-16">
         <div className="lg:col-span-5">
           <FadeUp y={12}>

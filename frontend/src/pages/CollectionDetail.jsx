@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeUp, Page, Breadcrumb } from "@/components/Reveal";
 import ProductCard from "@/components/ProductCard";
+import Seo from "@/components/Seo";
 import { collectionBySlug, collectionProducts } from "@/data/collections";
 
 export default function CollectionDetail() {
@@ -12,6 +13,12 @@ export default function CollectionDetail() {
 
   return (
     <Page className="limewash">
+      <Seo
+        title={`${collection.name} — Gift Assortments — The Harvest Theory`}
+        description={collection.description.slice(0, 160)}
+        image={`https://www.theharvesttheory.com${collection.image}`}
+        canonical={`https://www.theharvesttheory.com/collections/${collection.slug}`}
+      />
       <article data-testid="collection-detail">
         <div className="mx-auto max-w-[1500px] px-6 pt-32 md:px-10 md:pt-40 lg:px-16">
           <FadeUp y={12}>

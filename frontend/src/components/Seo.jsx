@@ -6,6 +6,8 @@ import { useEffect } from "react";
 // unmount, so pages without Seo fall back to the static head in index.html.
 
 const SITE = "The Harvest Theory";
+const BASE_URL = "https://www.theharvesttheory.com";
+const DEFAULT_IMAGE = `${BASE_URL}/images/editorial/preloader-ingredients.jpg`;
 
 function setMeta(key, attr, content, restore) {
   let el = document.head.querySelector(`meta[${key}="${attr}"]`);
@@ -20,14 +22,30 @@ function setMeta(key, attr, content, restore) {
   restore.push({ el, existed, prev });
 }
 
+function setLink(rel, href, restore) {
+  let el = document.head.querySelector(`link[rel="${rel}"]`);
+  const existed = !!el;
+  if (!el) {
+    el = document.createElement("link");
+    el.setAttribute("rel", rel);
+    document.head.appendChild(el);
+  }
+  const prev = el.getAttribute("href");
+  el.setAttribute("href", href);
+  restore.push({ el, existed, prev, isLink: true });
+}
+
 export default function Seo({
   title,
   description,
   type = "website",
+  image,
+  canonical,
   publishedTime,
   section,
   jsonLd,
 }) {
+  const ogImage = image || DEFAULT_IMAGE;
   const jsonLdStr = jsonLd ? JSON.stringify(jsonLd) : null;
 
   useEffect(() => {
@@ -40,11 +58,15 @@ export default function Seo({
     setMeta("property", "og:description", description, restore);
     setMeta("property", "og:type", type, restore);
     setMeta("property", "og:site_name", SITE, restore);
-    setMeta("name", "twitter:card", "summary", restore);
+    setMeta("property", "og:image", ogImage, restore);
+    setMeta("property", "og:url", canonical || `${BASE_URL}${window.location.pathname}`, restore);
+    setMeta("name", "twitter:card", "summary_large_image", restore);
     setMeta("name", "twitter:title", title, restore);
     setMeta("name", "twitter:description", description, restore);
+    setMeta("name", "twitter:image", ogImage, restore);
     if (publishedTime) setMeta("property", "article:published_time", publishedTime, restore);
     if (section) setMeta("property", "article:section", section, restore);
+    if (canonical) setLink("canonical", canonical, restore);
 
     let script = null;
     if (jsonLdStr) {
@@ -57,13 +79,13 @@ export default function Seo({
 
     return () => {
       document.title = prevTitle;
-      for (const { el, existed, prev } of restore) {
-        if (existed) el.setAttribute("content", prev);
+      for (const { el, existed, prev, isLink } of restore) {
+        if (existed) el.setAttribute(isLink ? "href" : "content", prev);
         else el.remove();
       }
       if (script) script.remove();
     };
-  }, [title, description, type, publishedTime, section, jsonLdStr]);
+  }, [title, description, type, ogImage, canonical, publishedTime, section, jsonLdStr]);
 
   return null;
 }

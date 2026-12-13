@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeUp, MaskedLines, Page, Breadcrumb } from "@/components/Reveal";
 import Interlude from "@/components/Interlude";
 import { FOUNDERS } from "@/data/site";
+import Seo from "@/components/Seo";
 
 const MUST_EARN = [
   { title: "Taste", line: "It must be genuinely enjoyable — never something consumed purely because it is considered healthy." },
@@ -20,6 +21,11 @@ function Eyebrow({ children }) {
 export default function Story() {
   return (
     <Page className="limewash">
+      <Seo
+        title="Our Story — The Harvest Theory"
+        description="The Harvest Theory was founded on a simple belief: that what you eat and drink every day should be genuinely good — in every sense of the word. Meet the founders and the theory behind every harvest."
+        canonical="https://www.theharvesttheory.com/story"
+      />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-20 md:px-10 md:pt-40 lg:px-16">
         <FadeUp y={12}>
           <Breadcrumb
