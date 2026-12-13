@@ -65,6 +65,6 @@ class RuntimeCORSMiddleware:
             return await self.app(scope,receive,send)
         if self.cors is None:
             self.cors=CORSMiddleware(self.app,allow_origins=list(self.settings_getter().cors_origins),
-                allow_credentials=False,allow_methods=['GET','POST'],
+                allow_credentials=False,allow_methods=['GET','POST','PUT','DELETE'],
                 allow_headers=['Content-Type','Idempotency-Key'],expose_headers=['Retry-After'])
         return await self.cors(scope,receive,send)
