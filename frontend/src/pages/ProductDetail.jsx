@@ -9,7 +9,7 @@ import { lifestyleLabel } from "@/data/lifestyles";
 import Seo from "@/components/Seo";
 import { apiFetchProducts } from "@/api/products";
 
-const BASE_URL = "https://www.theharvesttheory.com";
+const BASE_URL = "https://theharvesttheory.com";
 
 function productJsonLd(p) {
   const priceMatch = p.price ? p.price.replace(/[^\d.]/g, "") : null;

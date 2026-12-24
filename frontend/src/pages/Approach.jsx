@@ -61,7 +61,7 @@ export default function Approach() {
       <Seo
         title="Our Approach — The Harvest Theory"
         description="How we source, formulate and craft every product — from ingredient selection to final formulation. Quality at The Harvest Theory is not a standard; it is earned at every step."
-        canonical="https://www.theharvesttheory.com/approach"
+        canonical="https://theharvesttheory.com/approach"
       />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">
         <FadeUp y={12}>

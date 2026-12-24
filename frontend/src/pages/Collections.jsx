@@ -10,7 +10,7 @@ export default function Collections() {
       <Seo
         title="Gift Assortments — The Harvest Theory"
         description="Curated seasonal gift boxes and tea assortments from The Harvest Theory. Thoughtfully assembled collections of specialty teas and botanical beverages for every occasion."
-        canonical="https://www.theharvesttheory.com/collections"
+        canonical="https://theharvesttheory.com/collections"
       />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">
         <FadeUp y={12}>

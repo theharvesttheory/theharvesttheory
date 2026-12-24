@@ -16,8 +16,8 @@ export default function CollectionDetail() {
       <Seo
         title={`${collection.name} — Gift Assortments — The Harvest Theory`}
         description={collection.description.slice(0, 160)}
-        image={`https://www.theharvesttheory.com${collection.image}`}
-        canonical={`https://www.theharvesttheory.com/collections/${collection.slug}`}
+        image={`https://theharvesttheory.com${collection.image}`}
+        canonical={`https://theharvesttheory.com/collections/${collection.slug}`}
       />
       <article data-testid="collection-detail">
         <div className="mx-auto max-w-[1500px] px-6 pt-32 md:px-10 md:pt-40 lg:px-16">

@@ -535,7 +535,7 @@ export default function Home() {
       <Seo
         title="The Harvest Theory — Nourishment, by intent"
         description="A premium food and wellness house from India. Botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods — thoughtfully formulated."
-        canonical="https://www.theharvesttheory.com/"
+        canonical="https://theharvesttheory.com/"
       />
       <Hero />
       <Marquee />

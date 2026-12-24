@@ -131,7 +131,7 @@ export default function Contact() {
       <Seo
         title="Contact — The Harvest Theory"
         description="Get in touch with The Harvest Theory — product orders, retail and distribution, corporate gifting, export, collaborations, press and wholesale enquiries welcome."
-        canonical="https://www.theharvesttheory.com/contact"
+        canonical="https://theharvesttheory.com/contact"
       />
       <div className="mx-auto grid max-w-[1500px] gap-16 px-6 pt-32 pb-28 md:px-10 md:pt-40 lg:grid-cols-12 lg:px-16">
         <div className="lg:col-span-5">

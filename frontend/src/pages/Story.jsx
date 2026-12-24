@@ -24,7 +24,7 @@ export default function Story() {
       <Seo
         title="Our Story — The Harvest Theory"
         description="The Harvest Theory was founded on a simple belief: that what you eat and drink every day should be genuinely good — in every sense of the word. Meet the founders and the theory behind every harvest."
-        canonical="https://www.theharvesttheory.com/story"
+        canonical="https://theharvesttheory.com/story"
       />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-20 md:px-10 md:pt-40 lg:px-16">
         <FadeUp y={12}>

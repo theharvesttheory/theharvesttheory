@@ -6,7 +6,7 @@ import { useEffect } from "react";
 // unmount, so pages without Seo fall back to the static head in index.html.
 
 const SITE = "The Harvest Theory";
-const BASE_URL = "https://www.theharvesttheory.com";
+const BASE_URL = "https://theharvesttheory.com";
 const DEFAULT_IMAGE = `${BASE_URL}/images/editorial/preloader-ingredients.jpg`;
 
 function setMeta(key, attr, content, restore) {
