@@ -13,7 +13,7 @@ export default function ProductCard({ product, index = 0 }) {
           src={product.image}
           alt={product.name}
           loading={index < 3 ? "eager" : "lazy"}
-          className="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.045]"
+          className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.045]"
         />
         {product.packSize ? (
           <span className="absolute top-3 left-3 bg-cream/90 backdrop-blur px-2.5 py-1 text-[9px] uppercase tracking-[0.22em] text-olive">
