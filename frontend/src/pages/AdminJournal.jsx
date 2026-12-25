@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
-import { apiFetchArticles, apiCreateArticle, apiUpdateArticle, apiDeleteArticle } from "@/api/journal";
+import { apiFetchArticles, apiCreateArticle, apiUpdateArticle, apiDeleteArticle, apiSeedArticles } from "@/api/journal";
 
 const CATEGORIES = [
   "tea-ritual",
@@ -437,6 +437,18 @@ export default function AdminJournal() {
     setTimeout(() => setMsg(null), 4000);
   };
 
+  const handleSeed = async () => {
+    setSaving(true);
+    try {
+      const res = await apiSeedArticles();
+      flash(res.message);
+      load();
+    } catch {
+      flash("Seed failed.", true);
+    }
+    setSaving(false);
+  };
+
   const handleSave = async (data) => {
     setSaving(true);
     try {
@@ -478,6 +490,11 @@ export default function AdminJournal() {
             <a href="/admin/products" style={{ padding: "8px 18px", background: "transparent", color: "#5A5C37", border: "1px solid #5A5C37", borderRadius: 3, textDecoration: "none", fontSize: 13 }}>
               Products
             </a>
+            {articles.length === 0 && !loading && (
+              <button onClick={handleSeed} disabled={saving} style={{ padding: "8px 18px", background: "#5A5C37", color: "#fff", border: "none", borderRadius: 3, cursor: "pointer", fontSize: 13 }}>
+                Seed from defaults
+              </button>
+            )}
             <button
               onClick={() => setMode("add")}
               style={{ padding: "8px 18px", background: "#242716", color: "#fff", border: "none", borderRadius: 3, cursor: "pointer", fontSize: 13, fontWeight: 600 }}

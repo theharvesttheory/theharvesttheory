@@ -37,3 +37,9 @@ export const apiDeleteArticle = (slug) =>
     if (!r.ok) return r.json().then((e) => Promise.reject(e));
     return r.json();
   });
+
+export const apiSeedArticles = () =>
+  fetch(`${BASE}/api/journal/seed`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+  }).then((r) => r.json());
