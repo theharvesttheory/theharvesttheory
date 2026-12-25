@@ -139,13 +139,13 @@ export default function Products() {
 
       <section data-testid="products-grid" className="py-20 md:py-28">
         <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
-          <div className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:gap-x-12 lg:gap-y-14">
+          <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-10 lg:gap-y-12">
             {list.map((p, i) => {
               const row = [];
-              if (i > 0 && i % 4 === 0 && i < list.length) {
-                const brk = PRODUCT_BREAKS[(i / 4 - 1) % PRODUCT_BREAKS.length];
+              if (i > 0 && i % 6 === 0 && i < list.length) {
+                const brk = PRODUCT_BREAKS[(i / 6 - 1) % PRODUCT_BREAKS.length];
                 row.push(
-                  <div key={`break-${i}`} className="md:col-span-2">
+                  <div key={`break-${i}`} className="sm:col-span-2 lg:col-span-3">
                     <Interlude
                       testid={`products-interlude-${i / 4}`}
                       word={brk.word}
@@ -156,7 +156,7 @@ export default function Products() {
                 );
               }
               row.push(
-                <FadeUp key={p.slug} delay={(i % 2) * 0.06}>
+                <FadeUp key={p.slug} delay={(i % 3) * 0.06}>
                   <ProductCard product={p} index={i} />
                 </FadeUp>,
               );
