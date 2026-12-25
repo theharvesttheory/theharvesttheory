@@ -117,7 +117,7 @@ export default function ProductDetail() {
                 transition={{ duration: 1.1, ease: EASE, delay: 0.1 }}
                 className="overflow-hidden rounded-sm bg-creamdeep aspect-[4/3]"
               >
-                <img src={p.image} alt={p.name} className="h-full w-full object-cover" />
+                <img src={p.detailImage || p.image} alt={p.name} className="h-full w-full object-cover" />
               </motion.div>
               <p className="mt-3 text-[10px] uppercase tracking-[0.2em] text-ink/55">
                 {p.name} {p.packSize ? `· ${p.packSize.replace(" individual pack", "")}` : ""}

@@ -13,6 +13,7 @@ class Product(BaseModel):
     tagline: str
     description: str
     image: str
+    detailImage: Optional[str] = None
     ingredients: List[str] = []
     prep: str = ""
     notes: List[str] = []
