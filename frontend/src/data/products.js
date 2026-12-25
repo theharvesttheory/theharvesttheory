@@ -1,10 +1,7 @@
 export const categories = [
   { id: "all", label: "All Products" },
-  { id: "botanical", label: "Botanical Beverages" },
-  { id: "teas", label: "Teas & Infusions" },
-  { id: "matcha", label: "Matcha" },
-  { id: "coffee", label: "Coffee & Functional Beverages" },
-  { id: "traditional", label: "Traditional / Nutritional Foods" },
+  { id: "botanical-teas", label: "Botanical Teas" },
+  { id: "cacao", label: "Cacao Products" },
 ];
 
 export const categoryLabel = (id) =>

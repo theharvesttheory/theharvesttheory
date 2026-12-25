@@ -1,16 +1,19 @@
+import { useState, useEffect } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ArrowUpRight, Clock } from "lucide-react";
 import { FadeUp, Page, Breadcrumb } from "@/components/Reveal";
 import Seo from "@/components/Seo";
 import JournalCard from "@/components/JournalCard";
 import {
-  articleBySlug,
+  articles as staticArticles,
+  articleBySlug as staticArticleBySlug,
   journalCategoryLabel,
-  relatedArticles,
+  relatedArticles as staticRelatedArticles,
   formatDate,
   readingMinutes,
 } from "@/data/journal";
 import { productBySlug } from "@/data/products";
+import { apiFetchArticles } from "@/api/journal";
 
 // Renders *italic accent* and [label](/internal-link) inside article copy.
 function RichText({ text }) {
@@ -149,9 +152,26 @@ function TasteModule({ article }) {
 
 export default function JournalArticle() {
   const { slug } = useParams();
-  const a = articleBySlug(slug);
-  if (!a) return <Navigate to="/journal" replace />;
-  const related = relatedArticles(slug, 2);
+  const [articles, setArticles] = useState(staticArticles);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    apiFetchArticles()
+      .then((data) => { if (data.length > 0) setArticles(data); })
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
+  const a = articles.find((x) => x.slug === slug) || staticArticleBySlug(slug);
+  if (!loading && !a) return <Navigate to="/journal" replace />;
+  if (!a) return null;
+  const related = articles
+    .filter((x) => x.slug !== slug && x.category === a.category)
+    .slice(0, 2);
+  if (related.length === 0) {
+    const fallback = staticRelatedArticles(slug, 2);
+    if (fallback.length > 0 && related.length === 0) related.push(...fallback);
+  }
 
   const jsonLd = {
     "@context": "https://schema.org",

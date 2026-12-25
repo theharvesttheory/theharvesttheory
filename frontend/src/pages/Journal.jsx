@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
@@ -5,16 +6,18 @@ import { FadeUp, MaskedLines, Page, Breadcrumb } from "@/components/Reveal";
 import Seo from "@/components/Seo";
 import JournalCard from "@/components/JournalCard";
 import {
-  articles,
+  articles as staticArticles,
   journalCategories,
   journalCategoryLabel,
-  featuredArticle,
+  featuredArticle as staticFeaturedArticle,
   formatDate,
   readingMinutes,
 } from "@/data/journal";
+import { apiFetchArticles } from "@/api/journal";
 
 export default function Journal() {
   const [params, setParams] = useSearchParams();
+  const [articles, setArticles] = useState(staticArticles);
   const activeCat = params.get("cat") || "all";
   const setCat = (id) => {
     const next = new URLSearchParams();
@@ -22,7 +25,13 @@ export default function Journal() {
     setParams(next);
   };
 
-  const featured = featuredArticle();
+  useEffect(() => {
+    apiFetchArticles()
+      .then((data) => { if (data.length > 0) setArticles(data); })
+      .catch(() => {});
+  }, []);
+
+  const featured = articles.find((a) => a.featured) || staticFeaturedArticle();
   const filtered =
     activeCat === "all" ? articles : articles.filter((a) => a.category === activeCat);
   const showFeatured = activeCat === "all" && !!featured;

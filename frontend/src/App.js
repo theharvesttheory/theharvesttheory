@@ -22,6 +22,9 @@ import { IntroContext, lenisRef } from "@/context/app";
 const AdminProducts = process.env.REACT_APP_ENABLE_ADMIN === "true"
   ? require("@/pages/AdminProducts").default
   : null;
+const AdminJournal = process.env.REACT_APP_ENABLE_ADMIN === "true"
+  ? require("@/pages/AdminJournal").default
+  : null;
 
 class ErrorBoundary extends Component {
   constructor(props) {
@@ -62,6 +65,7 @@ function AnimatedRoutes() {
         <Route path="/journal" element={<Journal />} />
         <Route path="/journal/:slug" element={<JournalArticle />} />
         {AdminProducts && <Route path="/admin/products" element={<AdminProducts />} />}
+        {AdminJournal && <Route path="/admin/journal" element={<AdminJournal />} />}
         <Route path="*" element={<Home />} />
       </Routes>
     </AnimatePresence>

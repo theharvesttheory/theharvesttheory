@@ -1,21 +1,17 @@
 import { useState, useEffect, useCallback } from "react";
 import { apiFetchProducts, apiCreateProduct, apiUpdateProduct, apiDeleteProduct, apiSeedProducts } from "@/api/products";
 
-const CATEGORIES = ["botanical", "teas", "matcha", "coffee", "traditional"];
+const CATEGORIES = ["botanical-teas", "cacao"];
 const LIFESTYLES = [
-  { id: "launchpad", name: "Launchpad" },
-  { id: "steady-focus", name: "Steady Focus & Uplift" },
-  { id: "find-your-calm", name: "Find Your Calm" },
-  { id: "nourish-flourish", name: "Nourish & Flourish" },
-  { id: "ceremonial-indulgence", name: "Ceremonial Indulgence" },
-  { id: "sundowners-sleep", name: "Sundowners & Sleep" },
+  { id: "slimming", name: "Slimming" },
+  { id: "sleep", name: "Sleep" },
 ];
 
 const EMPTY_PRODUCT = {
   slug: "",
   name: "",
   subname: "",
-  category: "teas",
+  category: "botanical-teas",
   tagline: "",
   description: "",
   image: "",
