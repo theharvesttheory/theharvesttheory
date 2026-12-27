@@ -1,37 +1,59 @@
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { Link } from "react-router-dom";
-import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { FadeUp, MaskedLines, Page, EASE } from "@/components/Reveal";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import { FadeUp, Page, EASE } from "@/components/Reveal";
 import RotatingWord from "@/components/RotatingWord";
 import Marquee from "@/components/Marquee";
 import ProductCard from "@/components/ProductCard";
 import { products, categories } from "@/data/products";
-import { lifestyles } from "@/data/lifestyles";
-import { HERO_WORDS, FEATURED_SLUGS } from "@/data/site";
+import { HERO_WORDS } from "@/data/site";
+import { collections } from "@/data/collections";
 import { useIntro } from "@/context/app";
 import Seo from "@/components/Seo";
 
-const APPROACH = [
+const SHOP_BY = [
   {
-    n: "01",
-    title: "Sourcing",
-    line: "Fewer, better ingredients — from growers, gardens and waters we can name.",
+    id: "botanical-teas",
+    label: "Botanical Teas",
+    description: "Caffeine-free herbal infusions, crafted for colour, ritual and flavour.",
+    image: "/images/editorial/ritual-pour.jpg",
   },
   {
-    n: "02",
-    title: "Formulation",
-    line: "Short labels and honest ratios. Nothing that needs a footnote.",
+    id: "leaf-teas",
+    label: "Leaf Teas",
+    description: "Single-origin, minimally processed leaves — pure and unhurried.",
+    image: "/images/products/silver-serenity-indian-silver-needle-white-tea.jpg",
   },
   {
-    n: "03",
-    title: "Testing",
-    line: "Every batch checked for purity, consistency and taste.",
+    id: "cacao",
+    label: "Cacao Products",
+    description: "Nibs, bites and preserves — rooted in cacao, finished with intent.",
+    image: "/images/products/honey-kissed-cacao-nibs.jpg",
+  },
+];
+
+const RECIPE_PREVIEWS = [
+  {
+    slug: "blue-moon-evening-latte",
+    title: "Blue Moon Evening Latte",
+    description: "Blue pea tea warmed with oat milk, honey and a pinch of cinnamon.",
+    image: "/images/editorial/ritual-whisk.jpg",
+    time: "5 min",
   },
   {
-    n: "04",
-    title: "Craft",
-    line: "Small batches, slow methods, contemporary formats.",
+    slug: "ruby-radiance-sunrise-cooler",
+    title: "Ruby Radiance Sunrise Cooler",
+    description: "Hibiscus berry tea cold-brewed overnight, served with lemon and ice.",
+    image: "/images/editorial/fig-cup.jpg",
+    time: "8 hours (cold brew)",
+  },
+  {
+    slug: "cacao-nib-smoothie-bowl",
+    title: "Cacao Nib Smoothie Bowl",
+    description: "A thick smoothie base topped with honey-kissed cacao nibs and fresh fruit.",
+    image: "/images/editorial/fig-mango.jpg",
+    time: "10 min",
   },
 ];
 
@@ -49,7 +71,7 @@ function Hero() {
     <section
       ref={ref}
       data-testid="home-hero"
-      className="relative flex min-h-[100svh] items-start overflow-hidden"
+      className="relative flex min-h-[90svh] items-start overflow-hidden"
     >
       <img
         src="/images/editorial/preloader-ingredients.jpg"
@@ -58,12 +80,12 @@ function Hero() {
         className="pointer-events-none absolute inset-0 h-full w-full -translate-y-[10%] scale-[1.3] object-cover opacity-[0.12] saturate-[0.6]"
       />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-cream/40 via-transparent to-cream" />
-      <div className="relative z-10 mx-auto grid w-full max-w-[1500px] items-center gap-14 px-6 pt-24 pb-20 md:px-10 lg:grid-cols-12 lg:gap-10 lg:px-16 lg:pt-24">
-        <div className="lg:col-span-7">
+      <div className="relative z-10 mx-auto w-full max-w-[1500px] px-6 pt-28 pb-16 md:px-10 lg:px-16 lg:pt-32">
+        <div className="max-w-3xl">
           <FadeUp delay={d(0.05)} y={14}>
             <p className="eyebrow">A premium food &amp; wellness house</p>
           </FadeUp>
-          <h1 className="mt-8 font-display text-[clamp(3rem,8.5vw,7.75rem)] font-light leading-[0.98] tracking-[-0.02em] text-ink">
+          <h1 className="mt-8 font-display text-[clamp(2.8rem,7vw,6.5rem)] font-light leading-[0.98] tracking-[-0.02em] text-ink">
             <FadeUp delay={d(0.2)} y={0}>
               <RotatingWord words={HERO_WORDS} />
             </FadeUp>
@@ -79,62 +101,265 @@ function Hero() {
             </span>
           </h1>
           <FadeUp delay={d(0.6)} y={20}>
-            <p className="mt-10 max-w-md text-base md:text-lg font-light leading-relaxed text-ink/80">
+            <p className="mt-10 max-w-lg text-base md:text-lg font-light leading-relaxed text-ink/80">
               The right ingredients. Grown the right way. Harvested at the right
               time. Brought together with purpose.
             </p>
           </FadeUp>
           <FadeUp delay={d(0.75)} y={20}>
-            <div className="mt-12 flex flex-wrap items-center gap-8">
-              <Link to="/products" data-testid="hero-cta-products" className="btn-primary">
-                Explore Our Products
+            <div className="mt-10 flex flex-wrap items-center gap-6">
+              <Link to="/products" className="btn-primary">
+                Explore Products
                 <ArrowRight size={16} strokeWidth={1.5} />
               </Link>
               <Link
-                to="/story"
-                data-testid="hero-link-theory"
-                className="group text-[13px] uppercase tracking-[0.18em] text-ink/75 transition-colors duration-300 hover:text-olive"
+                to="/quiz"
+                className="group inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-ink/75 transition-colors duration-300 hover:text-olive"
               >
-                Discover Our Theory
-                <span className="mt-0.5 block h-px w-full origin-left scale-x-100 bg-ink/25 transition-transform duration-500 group-hover:scale-x-50" />
+                <Sparkles size={14} strokeWidth={1.5} />
+                Find your match
               </Link>
             </div>
           </FadeUp>
         </div>
-
-        <motion.div style={{ y: imgY }} className="relative lg:col-span-5">
-          <motion.div
-            initial={{ opacity: 0, scale: 1.08 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1], delay: d(0.35) }}
-            className="overflow-hidden rounded-sm"
-          >
-            <motion.img
-              src="/images/editorial/hero.jpg"
-              alt="The Harvest Theory — still life of products on warm cream plaster"
-              style={{ y: imgY }}
-              className="h-[440px] w-full object-cover md:h-[540px] xl:h-[600px]"
-            />
-          </motion.div>
-          <FadeUp delay={d(0.95)} className="absolute -bottom-5 left-6">
-            <span className="inline-block bg-cream px-4 py-2 text-[10px] uppercase tracking-[0.22em] text-olive border border-linewarm">
-              There is a theory behind every harvest
-            </span>
-          </FadeUp>
-        </motion.div>
-      </div>
-
-      <div className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 lg:flex">
-        <span className="text-[10px] uppercase tracking-[0.3em] text-ink/55">Scroll</span>
-        <span className="scroll-hint-line block h-10 w-px bg-ink/30" />
       </div>
     </section>
   );
 }
 
-function Philosophy() {
+function ProductsCarousel() {
+  const scrollRef = useRef(null);
   return (
-    <section data-testid="home-philosophy" className="py-28 md:py-40">
+    <section data-testid="home-products" className="border-t border-linewarm py-20 md:py-28">
+      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <FadeUp>
+            <p className="eyebrow">Our products</p>
+            <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-4xl">
+              The collection
+            </h2>
+          </FadeUp>
+          <FadeUp delay={0.1}>
+            <Link
+              to="/products"
+              className="group inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
+            >
+              View all
+              <ArrowUpRight
+                size={16}
+                strokeWidth={1.5}
+                className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </Link>
+          </FadeUp>
+        </div>
+      </div>
+      <FadeUp delay={0.15}>
+        <div
+          ref={scrollRef}
+          className="mt-12 flex gap-6 overflow-x-auto px-6 pb-4 md:px-10 lg:px-16 snap-x snap-mandatory"
+          style={{ scrollbarWidth: "none", msOverflowStyle: "none", WebkitOverflowScrolling: "touch" }}
+        >
+          {products.map((p, i) => (
+            <div
+              key={p.slug}
+              className="w-[280px] flex-shrink-0 snap-start md:w-[300px]"
+            >
+              <ProductCard product={p} index={i} />
+            </div>
+          ))}
+        </div>
+      </FadeUp>
+    </section>
+  );
+}
+
+function ShopBy() {
+  const catCounts = SHOP_BY.map((s) => ({
+    ...s,
+    count: products.filter((p) => p.category === s.id).length,
+  }));
+
+  return (
+    <section data-testid="home-shop-by" className="bg-creamdeep/60 py-24 md:py-36">
+      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
+        <FadeUp>
+          <p className="eyebrow">Shop by category</p>
+          <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-5xl">
+            Find your kind of <span className="font-accent italic">goodness</span>
+          </h2>
+        </FadeUp>
+        <div className="mt-14 grid gap-6 md:grid-cols-3 md:gap-8">
+          {catCounts.map((cat, i) => (
+            <FadeUp key={cat.id} delay={i * 0.1}>
+              <Link
+                to={`/products?cat=${cat.id}`}
+                className="group relative block aspect-[3/4] overflow-hidden"
+              >
+                <img
+                  src={cat.image}
+                  alt={cat.label}
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-olivedeep/80 via-olivedeep/30 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
+                  <p className="text-[10px] uppercase tracking-[0.24em] text-gold">
+                    {cat.count} {cat.count === 1 ? "product" : "products"}
+                  </p>
+                  <h3 className="mt-2 font-display text-2xl font-light tracking-tight text-cream md:text-3xl">
+                    {cat.label}
+                  </h3>
+                  <p className="mt-2 max-w-xs text-sm font-light leading-relaxed text-cream/75">
+                    {cat.description}
+                  </p>
+                  <span className="mt-5 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-cream/90 transition-colors duration-300 group-hover:text-gold">
+                    Explore
+                    <ArrowRight size={14} strokeWidth={1.5} className="transition-transform duration-500 group-hover:translate-x-1" />
+                  </span>
+                </div>
+              </Link>
+            </FadeUp>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function QuizTeaser() {
+  return (
+    <section data-testid="home-quiz" className="relative overflow-hidden py-28 md:py-40">
+      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
+        <div className="mx-auto grid max-w-5xl items-center gap-14 lg:grid-cols-2 lg:gap-20">
+          <FadeUp>
+            <div>
+              <p className="eyebrow">Product discovery</p>
+              <h2 className="mt-6 font-display text-4xl font-light leading-[1.06] tracking-tight text-ink md:text-5xl">
+                Find your kind of{" "}
+                <span className="font-accent italic">goodness.</span>
+              </h2>
+              <p className="mt-8 max-w-md text-base md:text-lg font-light leading-relaxed text-ink/80">
+                Not sure where to start? Answer a few quick questions about your
+                preferences and we&rsquo;ll point you to the products that suit
+                your taste, your routine and your day.
+              </p>
+              <Link to="/quiz" className="btn-primary mt-10">
+                Take the quiz
+                <Sparkles size={16} strokeWidth={1.5} />
+              </Link>
+            </div>
+          </FadeUp>
+          <FadeUp delay={0.15}>
+            <img
+              src="/images/editorial/ingredients-macro.jpg"
+              alt="Botanical ingredients — leaves, petals and spices"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-sm object-cover"
+            />
+          </FadeUp>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Gifting() {
+  return (
+    <section data-testid="home-gifting" className="border-t border-linewarm bg-creamdeep/60 py-24 md:py-36">
+      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <FadeUp>
+            <p className="eyebrow">Gifting</p>
+            <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-5xl">
+              The art of <span className="font-accent italic">giving</span>
+            </h2>
+          </FadeUp>
+          <FadeUp delay={0.1}>
+            <Link
+              to="/collections"
+              className="group inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
+            >
+              View all collections
+              <ArrowUpRight
+                size={16}
+                strokeWidth={1.5}
+                className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </Link>
+          </FadeUp>
+        </div>
+        <div className="mt-14 grid gap-8 md:grid-cols-2">
+          {collections.map((col, i) => (
+            <FadeUp key={col.slug} delay={i * 0.12}>
+              <Link
+                to={`/collections/${col.slug}`}
+                className="group relative block aspect-[16/10] overflow-hidden"
+              >
+                <img
+                  src={col.image}
+                  alt={col.name}
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-olivedeep/70 via-olivedeep/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
+                  <h3 className="font-display text-2xl font-light tracking-tight text-cream md:text-3xl">
+                    {col.name}
+                  </h3>
+                  <p className="mt-2 max-w-sm text-sm font-light leading-relaxed text-cream/80">
+                    {col.tagline}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-cream/90 transition-colors duration-300 group-hover:text-gold">
+                    Explore collection
+                    <ArrowRight size={14} strokeWidth={1.5} className="transition-transform duration-500 group-hover:translate-x-1" />
+                  </span>
+                </div>
+              </Link>
+            </FadeUp>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Testimonials() {
+  return (
+    <section data-testid="home-testimonials" className="py-28 md:py-36">
+      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
+        <FadeUp>
+          <p className="eyebrow">What people say</p>
+          <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-5xl">
+            Stories from our <span className="font-accent italic">community</span>
+          </h2>
+          <p className="mt-8 max-w-lg text-base font-light leading-relaxed text-ink/70">
+            Real voices, real experiences. This section will grow as our
+            community shares their stories with The Harvest Theory.
+          </p>
+        </FadeUp>
+        <FadeUp delay={0.1}>
+          <div className="mt-14 grid gap-8 md:grid-cols-3">
+            {[0, 1, 2].map((i) => (
+              <div
+                key={i}
+                className="flex aspect-[4/3] items-center justify-center rounded-sm border border-dashed border-ink/15 bg-creamdeep/40"
+              >
+                <p className="px-6 text-center text-sm font-light text-ink/40">
+                  Testimonial coming soon
+                </p>
+              </div>
+            ))}
+          </div>
+        </FadeUp>
+      </div>
+    </section>
+  );
+}
+
+function OurTheory() {
+  return (
+    <section data-testid="home-theory" className="border-t border-linewarm py-28 md:py-40">
       <div className="mx-auto grid max-w-[1500px] gap-14 px-6 md:px-10 lg:grid-cols-12 lg:px-16">
         <div className="lg:col-span-7">
           <FadeUp>
@@ -164,7 +389,6 @@ function Philosophy() {
           <FadeUp delay={0.22}>
             <Link
               to="/story"
-              data-testid="philosophy-theory-link"
               className="group mt-12 inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
             >
               Read our theory
@@ -180,7 +404,7 @@ function Philosophy() {
           <FadeUp delay={0.2}>
             <img
               src="/images/editorial/philosophy.jpg"
-              alt="Botanical ingredients arranged in a line on warm plaster"
+              alt="Botanical ingredients arranged on warm plaster"
               loading="lazy"
               className="aspect-[4/3] w-full rounded-sm object-cover"
             />
@@ -194,308 +418,56 @@ function Philosophy() {
   );
 }
 
-function ExploreProducts() {
-  const [tab, setTab] = useState("category");
-  const catList = categories.filter((c) => c.id !== "all");
-  const countForCat = (id) => products.filter((p) => p.category === id).length;
-  const countForLife = (id) =>
-    products.filter((p) => (p.lifestyle || []).includes(id)).length;
-
-  const tabBtn = (id, label) => (
-    <button
-      key={id}
-      data-testid={`home-explore-tab-${id}`}
-      onClick={() => setTab(id)}
-      className={`relative pb-2 text-[13px] uppercase tracking-[0.18em] transition-colors duration-300 ${
-        tab === id ? "text-olive" : "text-ink/60 hover:text-olive"
-      }`}
-    >
-      {label}
-      {tab === id && (
-        <motion.span
-          layoutId="explore-tab-underline"
-          className="absolute bottom-0 left-0 right-0 h-px bg-olive"
-        />
-      )}
-    </button>
-  );
-
+function RecipesTeaser() {
   return (
-    <section
-      data-testid="home-explore"
-      className="border-t border-linewarm py-28 md:py-36"
-    >
-      <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
-        <FadeUp>
-          <p className="eyebrow">Explore products</p>
-          <div className="mt-6 flex flex-wrap items-baseline gap-x-8 gap-y-3">
-            <h2 className="font-display text-4xl font-light tracking-tight text-ink md:text-5xl">
-              Browse by
-            </h2>
-            {tabBtn("category", "Category")}
-            {tabBtn("lifestyle", "Lifestyle")}
-          </div>
-        </FadeUp>
-
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={tab}
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.4, ease: EASE }}
-            className="mt-14"
-          >
-            {tab === "category"
-              ? catList.map((c, i) => (
-                  <FadeUp key={c.id} delay={i * 0.05}>
-                    <Link
-                      to={`/products?cat=${c.id}`}
-                      data-testid={`home-explore-cat-${c.id}`}
-                      className="group flex items-baseline justify-between gap-6 border-t border-ink/10 py-8 last:border-b md:py-10"
-                    >
-                      <span className="flex items-baseline gap-8">
-                        <span className="font-accent italic text-xl text-gold">
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <span>
-                          <span className="block font-display text-2xl font-light tracking-tight text-ink transition-colors duration-300 group-hover:text-olive md:text-3xl">
-                            {c.label}
-                          </span>
-                        </span>
-                      </span>
-                      <span className="flex items-center gap-6">
-                        <span className="hidden text-[11px] uppercase tracking-[0.2em] text-ink/55 sm:block">
-                          {countForCat(c.id)} products
-                        </span>
-                        <ArrowUpRight
-                          size={20}
-                          strokeWidth={1.25}
-                          className="text-olive opacity-0 transition-all duration-500 group-hover:opacity-100"
-                        />
-                      </span>
-                    </Link>
-                  </FadeUp>
-                ))
-              : lifestyles.map((l, i) => (
-                  <FadeUp key={l.id} delay={i * 0.05}>
-                    <Link
-                      to={`/products?mode=lifestyle&life=${l.id}`}
-                      data-testid={`home-explore-life-${l.id}`}
-                      className="group flex items-baseline justify-between gap-6 border-t border-ink/10 py-8 last:border-b md:py-10"
-                    >
-                      <span className="flex items-baseline gap-8">
-                        <span className="font-accent italic text-xl text-gold">
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <span>
-                          <span className="block font-display text-2xl font-light tracking-tight text-ink transition-colors duration-300 group-hover:text-olive md:text-3xl">
-                            {l.name}
-                          </span>
-                          <span className="mt-2 block max-w-lg text-sm font-light leading-relaxed text-ink/70">
-                            {l.description}
-                          </span>
-                        </span>
-                      </span>
-                      <span className="flex items-center gap-6">
-                        <span className="hidden text-[11px] uppercase tracking-[0.2em] text-ink/55 sm:block">
-                          {countForLife(l.id)} products
-                        </span>
-                        <ArrowUpRight
-                          size={20}
-                          strokeWidth={1.25}
-                          className="text-olive opacity-0 transition-all duration-500 group-hover:opacity-100"
-                        />
-                      </span>
-                    </Link>
-                  </FadeUp>
-                ))}
-          </motion.div>
-        </AnimatePresence>
-      </div>
-    </section>
-  );
-}
-
-function Featured() {
-  const featured = FEATURED_SLUGS.map((s) => products.find((p) => p.slug === s)).filter(Boolean);
-  return (
-    <section
-      data-testid="home-featured"
-      className="border-t border-linewarm bg-creamdeep/60 py-28 md:py-36"
-    >
+    <section data-testid="home-recipes" className="bg-creamdeep/60 py-24 md:py-36">
       <div className="mx-auto max-w-[1500px] px-6 md:px-10 lg:px-16">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <FadeUp>
-            <p className="eyebrow">The collection</p>
-            <h2 className="mt-6 font-display text-4xl font-light tracking-tight text-ink md:text-5xl">
-              Made to be used <span className="font-accent italic">daily</span>
+            <p className="eyebrow">Recipes &amp; rituals</p>
+            <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-5xl">
+              Ways to <span className="font-accent italic">enjoy</span>
             </h2>
           </FadeUp>
           <FadeUp delay={0.1}>
             <Link
-              to="/products"
-              data-testid="home-view-all"
+              to="/recipes"
               className="group inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
             >
-              View all products
+              All recipes
               <ArrowUpRight
-                size={18}
+                size={16}
                 strokeWidth={1.5}
-                className="transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-1"
+                className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               />
             </Link>
           </FadeUp>
         </div>
-
-        <div className="mt-16 grid gap-14 md:grid-cols-3 md:gap-10 lg:gap-16">
-          {featured.map((p, i) => (
-            <FadeUp
-              key={p.slug}
-              delay={i * 0.1}
-              className={i === 1 ? "md:mt-20" : i === 2 ? "md:mt-40" : ""}
-            >
-              <ProductCard product={p} index={i} />
+        <div className="mt-14 grid gap-8 md:grid-cols-3">
+          {RECIPE_PREVIEWS.map((r, i) => (
+            <FadeUp key={r.slug} delay={i * 0.1}>
+              <Link to={`/recipes/${r.slug}`} className="group block">
+                <div className="aspect-[4/3] overflow-hidden rounded-sm">
+                  <img
+                    src={r.image}
+                    alt={r.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <p className="mt-4 text-[10px] uppercase tracking-[0.22em] text-terracotta">
+                  {r.time}
+                </p>
+                <h3 className="mt-2 font-display text-xl font-light tracking-tight text-ink transition-colors duration-300 group-hover:text-olive md:text-2xl">
+                  {r.title}
+                </h3>
+                <p className="mt-2 text-sm font-light leading-relaxed text-ink/70">
+                  {r.description}
+                </p>
+              </Link>
             </FadeUp>
           ))}
         </div>
-      </div>
-    </section>
-  );
-}
-
-function Approach() {
-  return (
-    <section data-testid="home-approach" className="py-28 md:py-36">
-      <div className="mx-auto grid max-w-[1500px] gap-16 px-6 md:px-10 lg:grid-cols-12 lg:px-16">
-        <div className="lg:col-span-5">
-          <div className="lg:sticky lg:top-28">
-            <FadeUp>
-              <p className="eyebrow">Ingredients &amp; approach</p>
-              <h2 className="mt-6 font-display text-4xl font-light leading-[1.06] tracking-tight text-ink md:text-5xl">
-                Ingredients, taken <span className="font-accent italic">seriously.</span>
-              </h2>
-              <p className="mt-8 max-w-sm text-base font-light leading-relaxed text-ink/80">
-                Quality you can taste is mostly a chain of small, unglamorous
-                decisions — made early, made honestly.
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.12}>
-              <img
-                src="/images/editorial/ingredients-macro.jpg"
-                alt="Macro of botanical ingredients — leaves, petals, spices and seeds"
-                loading="lazy"
-                className="mt-12 aspect-[3/4] w-full rounded-sm object-cover"
-              />
-            </FadeUp>
-          </div>
-        </div>
-
-        <div className="lg:col-span-6 lg:col-start-7">
-          <div>
-            {APPROACH.map((a, i) => (
-              <FadeUp key={a.n} delay={i * 0.07}>
-                <div
-                  data-testid={`approach-item-${a.n}`}
-                  className="flex items-baseline gap-8 border-t border-ink/10 py-10 last:border-b md:py-12"
-                >
-                  <span className="font-accent italic text-xl text-gold">{a.n}</span>
-                  <div>
-                    <h3 className="font-display text-2xl font-light tracking-tight text-ink md:text-3xl">
-                      {a.title}
-                    </h3>
-                    <p className="mt-3 max-w-md text-sm md:text-base font-light leading-relaxed text-ink/75">
-                      {a.line}
-                    </p>
-                  </div>
-                </div>
-              </FadeUp>
-            ))}
-          </div>
-          <FadeUp delay={0.1}>
-            <Link
-              to="/approach"
-              data-testid="approach-page-link"
-              className="group mt-10 inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
-            >
-              Explore our full approach
-              <ArrowRight
-                size={16}
-                strokeWidth={1.5}
-                className="transition-transform duration-500 group-hover:translate-x-1.5"
-              />
-            </Link>
-          </FadeUp>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Sourcing() {
-  return (
-    <section data-testid="home-sourcing" className="border-t border-linewarm py-28 md:py-36">
-      <FadeUp y={40}>
-        <div className="relative overflow-hidden">
-          <img
-            src="/images/editorial/sourcing.jpg"
-            alt="Hands sorting whole spices and tea leaves over a wooden table"
-            loading="lazy"
-            className="h-[420px] w-full object-cover md:h-[560px]"
-          />
-          <div className="absolute inset-0 bg-olivedeep/15" />
-        </div>
-      </FadeUp>
-      <div className="mx-auto mt-16 grid max-w-[1500px] gap-10 px-6 md:px-10 lg:grid-cols-12 lg:px-16">
-        <div className="lg:col-span-5">
-          <FadeUp>
-            <p className="eyebrow !text-wood">Sourcing &amp; craft</p>
-            <h2 className="mt-6 font-display text-3xl font-light tracking-tight text-ink md:text-4xl">
-              Slow methods, <span className="font-accent italic">modern formats.</span>
-            </h2>
-          </FadeUp>
-        </div>
-        <div className="lg:col-span-4 lg:col-start-8">
-          <FadeUp delay={0.1}>
-            <p className="text-base font-light leading-relaxed text-ink/80 md:text-lg">
-              We work close to the source — small growers, gardens and presses
-              we can name — and finish everything in contemporary formats that
-              respect both the ingredient and your day.
-            </p>
-          </FadeUp>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function StoryTeaser() {
-  return (
-    <section
-      data-testid="home-story-teaser"
-      className="border-t border-linewarm bg-creamdeep/60 py-28 md:py-36"
-    >
-      <div className="mx-auto max-w-[1100px] px-6 md:px-10 lg:px-16">
-        <FadeUp>
-          <p className="eyebrow">Our story</p>
-          <blockquote className="mt-8 font-display text-3xl font-light leading-[1.15] tracking-tight text-ink md:text-5xl">
-            &ldquo;The Harvest Theory began in a year of introspection and
-            personal growth — and became{" "}
-            <span className="font-accent italic">a theory of nourishment.</span>&rdquo;
-          </blockquote>
-          <Link
-            to="/story"
-            data-testid="home-story-link"
-            className="group mt-12 inline-flex items-center gap-3 text-[13px] uppercase tracking-[0.18em] text-olive"
-          >
-            Our Story / Our Theory
-            <ArrowRight
-              size={16}
-              strokeWidth={1.5}
-              className="transition-transform duration-500 group-hover:translate-x-1.5"
-            />
-          </Link>
-        </FadeUp>
       </div>
     </section>
   );
@@ -519,10 +491,19 @@ function FinalCta() {
           <h2 className="mt-8 max-w-3xl font-display text-4xl font-light leading-[1.05] tracking-tight text-cream md:text-6xl">
             Taste what the theory <span className="font-accent italic">makes.</span>
           </h2>
-          <Link to="/products" data-testid="final-cta-products" className="btn-cream mt-12">
-            Explore Our Products
-            <ArrowRight size={16} strokeWidth={1.5} />
-          </Link>
+          <div className="mt-12 flex flex-wrap items-center gap-6">
+            <Link to="/products" className="btn-cream">
+              Explore Products
+              <ArrowRight size={16} strokeWidth={1.5} />
+            </Link>
+            <Link
+              to="/quiz"
+              className="btn-cream-ghost"
+            >
+              Take the Quiz
+              <Sparkles size={16} strokeWidth={1.5} />
+            </Link>
+          </div>
         </FadeUp>
       </div>
     </section>
@@ -534,17 +515,18 @@ export default function Home() {
     <Page className="limewash">
       <Seo
         title="The Harvest Theory — Nourishment, by intent"
-        description="A premium food and wellness house from India. Botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods — thoughtfully formulated."
+        description="A premium food and wellness house from India. Botanical teas, leaf teas, cacao products and curated gifting — thoughtfully formulated."
         canonical="https://theharvesttheory.com/"
       />
       <Hero />
       <Marquee />
-      <ExploreProducts />
-      <Philosophy />
-      <Featured />
-      <Approach />
-      <Sourcing />
-      <StoryTeaser />
+      <ProductsCarousel />
+      <ShopBy />
+      <QuizTeaser />
+      <Gifting />
+      <Testimonials />
+      <OurTheory />
+      <RecipesTeaser />
       <FinalCta />
     </Page>
   );

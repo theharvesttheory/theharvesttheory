@@ -18,6 +18,9 @@ import Privacy from "@/pages/Privacy";
 import NewsletterAction from "@/pages/NewsletterAction";
 import Journal from "@/pages/Journal";
 import JournalArticle from "@/pages/JournalArticle";
+import Quiz from "@/pages/Quiz";
+import Recipes from "@/pages/Recipes";
+import RecipeDetail from "@/pages/RecipeDetail";
 import { IntroContext, lenisRef } from "@/context/app";
 const AdminProducts = process.env.REACT_APP_ENABLE_ADMIN === "true"
   ? require("@/pages/AdminProducts").default
@@ -64,6 +67,9 @@ function AnimatedRoutes() {
         <Route path="/newsletter/unsubscribe" element={<NewsletterAction action="unsubscribe" />} />
         <Route path="/journal" element={<Journal />} />
         <Route path="/journal/:slug" element={<JournalArticle />} />
+        <Route path="/quiz" element={<Quiz />} />
+        <Route path="/recipes" element={<Recipes />} />
+        <Route path="/recipes/:slug" element={<RecipeDetail />} />
         {AdminProducts && <Route path="/admin/products" element={<AdminProducts />} />}
         {AdminJournal && <Route path="/admin/journal" element={<AdminJournal />} />}
         <Route path="*" element={<Home />} />

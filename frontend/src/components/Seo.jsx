@@ -53,6 +53,9 @@ export default function Seo({
     const restore = [];
 
     document.title = title;
+    if (process.env.REACT_APP_NOINDEX === "true") {
+      setMeta("name", "robots", "noindex, nofollow", restore);
+    }
     setMeta("name", "description", description, restore);
     setMeta("property", "og:title", title, restore);
     setMeta("property", "og:description", description, restore);

@@ -68,9 +68,9 @@ module.exports = {
         linewarm: '#E1DACA'
       },
       fontFamily: {
-        display: ['Fraunces', 'Georgia', 'serif'],
-        accent: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['Outfit', 'Helvetica Neue', 'sans-serif']
+        display: ['"Source Serif 4"', 'Georgia', 'serif'],
+        accent: ['"Source Serif 4"', 'Georgia', 'serif'],
+        sans: ['Inter', 'Helvetica Neue', 'sans-serif'],
       },
       keyframes: {
         'accordion-down': {

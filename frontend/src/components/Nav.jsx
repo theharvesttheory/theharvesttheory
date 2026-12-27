@@ -1,31 +1,44 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
+import { ChevronDown } from "lucide-react";
 import Logo from "./Logo";
 import { EASE } from "./Reveal";
 import { lenisRef } from "@/context/app";
 
+const SHOP_SUBMENU = [
+  { to: "/products?cat=botanical-teas", label: "Botanical Teas" },
+  { to: "/products?cat=leaf-teas", label: "Leaf Teas" },
+  { to: "/products?cat=cacao", label: "Cacao Products" },
+  { to: "/products", label: "All Products" },
+];
+
 const LINKS = [
-  { to: "/products", label: "Products" },
-  { to: "/collections", label: "Gift Assortments" },
-  { to: "/journal", label: "Journal" },
-  { to: "/approach", label: "Our Approach" },
+  { to: "/products", label: "Shop", submenu: SHOP_SUBMENU },
+  { to: "/collections", label: "Gifting" },
   { to: "/story", label: "Our Theory" },
+  { to: "/recipes", label: "Recipes & Rituals" },
+  { to: "/journal", label: "Journal" },
 ];
 
 const MOBILE_LINKS = [
   { to: "/", label: "Home" },
-  { to: "/products", label: "Products" },
-  { to: "/collections", label: "Gift Assortments" },
+  { to: "/products", label: "Shop All" },
+  { to: "/products?cat=botanical-teas", label: "Botanical Teas", indent: true },
+  { to: "/products?cat=leaf-teas", label: "Leaf Teas", indent: true },
+  { to: "/products?cat=cacao", label: "Cacao Products", indent: true },
+  { to: "/collections", label: "Gifting" },
+  { to: "/story", label: "Our Theory" },
+  { to: "/recipes", label: "Recipes & Rituals" },
   { to: "/journal", label: "Journal" },
-  { to: "/approach", label: "Our Approach" },
-  { to: "/story", label: "Our Story / Our Theory" },
+  { to: "/quiz", label: "Find Your Match" },
   { to: "/contact", label: "Contact" },
 ];
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [shopOpen, setShopOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -37,14 +50,18 @@ export default function Nav() {
 
   useEffect(() => {
     setOpen(false);
-  }, [location.pathname]);
+    setShopOpen(false);
+  }, [location.pathname, location.search]);
 
   useEffect(() => {
     if (open) lenisRef.current?.stop();
     else lenisRef.current?.start();
   }, [open]);
 
-  const isActive = (to) => location.pathname.startsWith(to);
+  const isActive = (to) => {
+    if (to === "/products") return location.pathname === "/products";
+    return location.pathname.startsWith(to);
+  };
 
   return (
     <>
@@ -67,24 +84,71 @@ export default function Nav() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6 lg:gap-8 xl:gap-12">
-            {LINKS.map((l) => (
-              <Link
-                key={l.to}
-                to={l.to}
-                data-testid={`nav-link-${l.label.toLowerCase().replace(/\s+/g, "-")}`}
-                className={`relative px-1 py-2 text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${
-                  isActive(l.to) ? "text-olive" : "text-ink/75 hover:text-olive"
-                }`}
-              >
-                {l.label}
-                {isActive(l.to) && (
-                  <motion.span
-                    layoutId="nav-underline"
-                    className="absolute bottom-1 left-1 right-1 h-px bg-olive"
-                  />
-                )}
-              </Link>
-            ))}
+            {LINKS.map((l) =>
+              l.submenu ? (
+                <div
+                  key={l.to}
+                  className="relative"
+                  onMouseEnter={() => setShopOpen(true)}
+                  onMouseLeave={() => setShopOpen(false)}
+                >
+                  <Link
+                    to={l.to}
+                    className={`relative flex items-center gap-1 px-1 py-2 text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${
+                      isActive(l.to) ? "text-olive" : "text-ink/75 hover:text-olive"
+                    }`}
+                  >
+                    {l.label}
+                    <ChevronDown size={12} strokeWidth={1.5} className={`transition-transform duration-300 ${shopOpen ? "rotate-180" : ""}`} />
+                    {isActive(l.to) && (
+                      <motion.span
+                        layoutId="nav-underline"
+                        className="absolute bottom-1 left-1 right-1 h-px bg-olive"
+                      />
+                    )}
+                  </Link>
+                  <AnimatePresence>
+                    {shopOpen && (
+                      <motion.div
+                        initial={{ opacity: 0, y: 8 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: 8 }}
+                        transition={{ duration: 0.2, ease: EASE }}
+                        className="absolute left-0 top-full pt-2"
+                      >
+                        <div className="min-w-[200px] border border-linewarm bg-cream/95 backdrop-blur-xl py-3">
+                          {l.submenu.map((s) => (
+                            <Link
+                              key={s.to}
+                              to={s.to}
+                              className="block px-5 py-2.5 text-[11px] uppercase tracking-[0.16em] text-ink/75 transition-colors duration-200 hover:text-olive hover:bg-creamdeep/60"
+                            >
+                              {s.label}
+                            </Link>
+                          ))}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              ) : (
+                <Link
+                  key={l.to}
+                  to={l.to}
+                  className={`relative px-1 py-2 text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${
+                    isActive(l.to) ? "text-olive" : "text-ink/75 hover:text-olive"
+                  }`}
+                >
+                  {l.label}
+                  {isActive(l.to) && (
+                    <motion.span
+                      layoutId="nav-underline"
+                      className="absolute bottom-1 left-1 right-1 h-px bg-olive"
+                    />
+                  )}
+                </Link>
+              )
+            )}
             <Link
               to="/contact"
               data-testid="nav-cta"
@@ -127,16 +191,22 @@ export default function Nav() {
             <nav className="flex flex-col gap-1">
               {MOBILE_LINKS.map((l, i) => (
                 <motion.div
-                  key={l.to}
+                  key={l.to + l.label}
                   initial={{ opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, ease: EASE, delay: 0.08 + i * 0.06 }}
+                  transition={{ duration: 0.6, ease: EASE, delay: 0.08 + i * 0.04 }}
                 >
                   <Link
                     to={l.to}
-                    data-testid={`nav-mobile-link-${l.label.toLowerCase().replace(/[\s/]+/g, "-")}`}
-                    className={`block font-display font-light text-[2.6rem] leading-tight py-2 ${
-                      location.pathname === l.to ? "text-olive" : "text-ink"
+                    className={`block py-2 ${
+                      l.indent
+                        ? "pl-8 font-sans text-base font-light text-ink/70"
+                        : "font-display font-light text-[2.4rem] leading-tight text-ink"
+                    } ${
+                      location.pathname === l.to ||
+                      (l.to.includes("?") && location.pathname + location.search === l.to)
+                        ? "!text-olive"
+                        : ""
                     }`}
                   >
                     {l.label}

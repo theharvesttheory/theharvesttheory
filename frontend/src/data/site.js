@@ -9,7 +9,7 @@ export const MARQUEE_ITEMS = [
   "The whole, greater than its parts",
 ];
 
-export const FEATURED_SLUGS = ["root-and-leaf", "coco-matcha", "lopchu"];
+export const FEATURED_SLUGS = ["blue-moon-blue-pea-spiced-tea", "ruby-radiance-hibiscus-berry-green-tea", "honey-kissed-cacao-nibs"];
 
 // Scroll-break lines shown between products (one after every 4 items, cycling).
 export const PRODUCT_BREAKS = [
