@@ -14,8 +14,8 @@ import Seo from "@/components/Seo";
 
 const SHOP_BY = [
   {
-    id: "botanical-teas",
-    label: "Botanical Teas",
+    id: "botanical-infusions",
+    label: "Botanical Infusions",
     description: "Caffeine-free herbal infusions, crafted for colour, ritual and flavour.",
     image: "/images/editorial/ritual-pour.jpg",
   },
@@ -37,14 +37,14 @@ const RECIPE_PREVIEWS = [
   {
     slug: "blue-moon-evening-latte",
     title: "Blue Moon Evening Latte",
-    description: "Blue pea tea warmed with oat milk, honey and a pinch of cinnamon.",
+    description: "Blue pea infusion warmed with oat milk, honey and a pinch of cinnamon.",
     image: "/images/editorial/ritual-whisk.jpg",
     time: "5 min",
   },
   {
     slug: "ruby-radiance-sunrise-cooler",
     title: "Ruby Radiance Sunrise Cooler",
-    description: "Hibiscus berry tea cold-brewed overnight, served with lemon and ice.",
+    description: "Hibiscus berry green tea cold-brewed overnight, served with lemon and ice.",
     image: "/images/editorial/fig-cup.jpg",
     time: "8 hours (cold brew)",
   },

@@ -3,14 +3,14 @@ export const recipes = [
     slug: "blue-moon-evening-latte",
     title: "Blue Moon Evening Latte",
     description:
-      "A colour-changing latte made with Blue Moon blue pea tea, oat milk, honey and a pinch of cinnamon. The perfect wind-down drink.",
+      "A colour-changing latte made with Blue Moon blue pea infusion, oat milk, honey and a pinch of cinnamon. The perfect wind-down drink.",
     image: "/images/editorial/ritual-whisk.jpg",
     time: "5 min",
     servings: "1 cup",
-    category: "tea",
+    category: "brew",
     productSlugs: ["blue-moon-blue-pea-spiced-tea"],
     ingredients: [
-      "1 tsp Blue Moon Blue Pea Spiced Tea",
+      "1 tsp Blue Moon Blue Pea Spiced Infusion",
       "200 ml oat milk (or milk of choice)",
       "1 tsp honey",
       "A pinch of ground cinnamon",
@@ -19,14 +19,14 @@ export const recipes = [
     steps: [
       "Steep one teaspoon of Blue Moon in 80 ml of hot water for four minutes. The liquid will turn a deep indigo.",
       "Warm the oat milk gently in a small saucepan or with a milk frother — do not boil.",
-      "Strain the tea concentrate into your favourite mug.",
+      "Strain the concentrate into your favourite mug.",
       "Stir in the honey until dissolved.",
-      "Pour the warm, frothed oat milk over the tea slowly. Watch the colour blend.",
+      "Pour the warm, frothed oat milk over the infusion slowly. Watch the colour blend.",
       "Dust with a pinch of cinnamon and serve immediately.",
     ],
     tips: [
       "Add a squeeze of lemon before the milk for a purple-to-pink colour shift.",
-      "For an iced version, let the tea concentrate cool, pour over ice, then top with cold frothed milk.",
+      "For an iced version, let the concentrate cool, pour over ice, then top with cold frothed milk.",
     ],
   },
   {
@@ -37,7 +37,7 @@ export const recipes = [
     image: "/images/editorial/fig-cup.jpg",
     time: "8 hours (cold brew)",
     servings: "2 glasses",
-    category: "tea",
+    category: "brew",
     productSlugs: ["ruby-radiance-hibiscus-berry-green-tea"],
     ingredients: [
       "2 tsp Ruby Radiance Hibiscus Berry Green Tea",
@@ -66,7 +66,7 @@ export const recipes = [
     image: "/images/editorial/ritual-pour.jpg",
     time: "10 min",
     servings: "1 cup",
-    category: "tea",
+    category: "brew",
     productSlugs: ["silver-serenity-indian-silver-needle-white-tea"],
     ingredients: [
       "1 tsp Silver Serenity Indian Silver Needle White Tea",
@@ -93,10 +93,10 @@ export const recipes = [
     image: "/images/editorial/hero.jpg",
     time: "6 hours (cold brew)",
     servings: "2 glasses",
-    category: "tea",
+    category: "brew",
     productSlugs: ["berry-berry-hibiscus"],
     ingredients: [
-      "2 tsp Berry Berry Hibiscus tea",
+      "2 tsp Berry Berry Hibiscus",
       "400 ml cold water",
       "4–5 fresh mint leaves",
       "100 ml sparkling water",
@@ -118,14 +118,14 @@ export const recipes = [
     slug: "blue-moon-moon-milk",
     title: "Blue Moon Moon Milk",
     description:
-      "A soothing bedtime drink made with Blue Moon tea, warm milk, a pinch of turmeric and honey. Colour-changing comfort before sleep.",
+      "A soothing bedtime drink made with Blue Moon, warm milk, a pinch of turmeric and honey. Colour-changing comfort before sleep.",
     image: "/images/editorial/story-table.jpg",
     time: "8 min",
     servings: "1 cup",
-    category: "tea",
+    category: "brew",
     productSlugs: ["blue-moon-blue-pea-spiced-tea"],
     ingredients: [
-      "1 tsp Blue Moon Blue Pea Spiced Tea",
+      "1 tsp Blue Moon Blue Pea Spiced Infusion",
       "250 ml whole milk or oat milk",
       "A small pinch of ground turmeric",
       "1 tsp honey",
@@ -135,11 +135,11 @@ export const recipes = [
       "Steep one teaspoon of Blue Moon in 60 ml of hot water for four minutes. Strain.",
       "Warm the milk in a small saucepan over low heat. Add the turmeric and stir gently.",
       "Once the milk is warm (not boiling), pour it into a mug.",
-      "Add the blue tea concentrate and stir — the colour will shift as it blends with the golden milk.",
+      "Add the Blue Moon concentrate and stir — the colour will shift as it blends with the golden milk.",
       "Stir in the honey. Drink slowly, at least thirty minutes before bed.",
     ],
     tips: [
-      "The turmeric adds warmth and a golden tint that plays against the blue of the tea. The result is a soft, shifting lavender.",
+      "The turmeric adds warmth and a golden tint that plays against the blue of the infusion. The result is a soft, shifting lavender.",
     ],
   },
   {
@@ -240,7 +240,7 @@ export const recipes = [
     category: "ritual",
     productSlugs: ["blue-moon-blue-pea-spiced-tea"],
     ingredients: [
-      "1 tsp Blue Moon Blue Pea Spiced Tea",
+      "1 tsp Blue Moon Blue Pea Spiced Infusion",
       "200 ml hot water (not boiling)",
       "A quiet room",
       "A notebook or journal (optional)",
@@ -249,13 +249,13 @@ export const recipes = [
       "Put away your phone and close your laptop. The ritual begins with removing the screens.",
       "Boil the kettle, then wait two minutes for the water to cool slightly.",
       "Place one teaspoon of Blue Moon in a clear cup or teapot. Pour the water over it slowly.",
-      "While the tea steeps for four minutes, sit still. Notice the colour deepening in the cup.",
+      "While it steeps for four minutes, sit still. Notice the colour deepening in the cup.",
       "Strain and hold the cup with both hands. Take the first sip before you do anything else.",
       "If you keep a journal, now is a good time. Write three things from the day — without judgment.",
       "Finish the cup slowly. When it is empty, the day is done.",
     ],
     tips: [
-      "The colour-changing nature of blue pea tea makes the steeping itself part of the ritual. Use a clear vessel.",
+      "The colour-changing nature of blue pea infusion makes the steeping itself part of the ritual. Use a clear vessel.",
     ],
   },
   {

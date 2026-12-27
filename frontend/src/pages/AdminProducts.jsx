@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { apiFetchProducts, apiCreateProduct, apiUpdateProduct, apiDeleteProduct, apiSeedProducts } from "@/api/products";
 
-const CATEGORIES = ["botanical-teas", "cacao"];
+const CATEGORIES = ["botanical-infusions", "leaf-teas", "cacao"];
 const LIFESTYLES = [
   { id: "slimming", name: "Slimming" },
   { id: "sleep", name: "Sleep" },
@@ -11,7 +11,7 @@ const EMPTY_PRODUCT = {
   slug: "",
   name: "",
   subname: "",
-  category: "botanical-teas",
+  category: "botanical-infusions",
   tagline: "",
   description: "",
   image: "",

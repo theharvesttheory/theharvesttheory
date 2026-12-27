@@ -8,7 +8,7 @@ import Seo from "@/components/Seo";
 
 const TABS = [
   { id: "all", label: "All" },
-  { id: "tea", label: "Tea Recipes" },
+  { id: "brew", label: "Brews & Infusions" },
   { id: "cacao", label: "Cacao Recipes" },
   { id: "ritual", label: "Rituals" },
 ];

@@ -7,7 +7,7 @@ import { EASE } from "./Reveal";
 import { lenisRef } from "@/context/app";
 
 const SHOP_SUBMENU = [
-  { to: "/products?cat=botanical-teas", label: "Botanical Teas" },
+  { to: "/products?cat=botanical-infusions", label: "Botanical Infusions" },
   { to: "/products?cat=leaf-teas", label: "Leaf Teas" },
   { to: "/products?cat=cacao", label: "Cacao Products" },
   { to: "/products", label: "All Products" },
@@ -24,7 +24,7 @@ const LINKS = [
 const MOBILE_LINKS = [
   { to: "/", label: "Home" },
   { to: "/products", label: "Shop All" },
-  { to: "/products?cat=botanical-teas", label: "Botanical Teas", indent: true },
+  { to: "/products?cat=botanical-infusions", label: "Botanical Infusions", indent: true },
   { to: "/products?cat=leaf-teas", label: "Leaf Teas", indent: true },
   { to: "/products?cat=cacao", label: "Cacao Products", indent: true },
   { to: "/collections", label: "Gifting" },

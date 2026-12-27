@@ -1,6 +1,6 @@
 export const categories = [
   { id: "all", label: "All Products" },
-  { id: "botanical-teas", label: "Botanical Teas" },
+  { id: "botanical-infusions", label: "Botanical Infusions" },
   { id: "leaf-teas", label: "Leaf Teas" },
   { id: "cacao", label: "Cacao Products" },
 ];
@@ -12,8 +12,8 @@ export const products = [
   {
     slug: "blue-moon-blue-pea-spiced-tea",
     name: "Blue Moon",
-    subname: "Blue Pea Spiced Tea",
-    category: "botanical-teas",
+    subname: "Blue Pea Spiced Infusion",
+    category: "botanical-infusions",
     tagline: "A colour-changing blue pea infusion with warm spices.",
     description:
       "Blue pea flower steeped into a vivid indigo cup, lifted with warm spices. Add a squeeze of citrus and watch it shift. A slow, beautiful ritual for the end of the day.",
@@ -33,7 +33,7 @@ export const products = [
     slug: "ruby-radiance-hibiscus-berry-green-tea",
     name: "Ruby Radiance",
     subname: "Hibiscus Berry Green Tea",
-    category: "botanical-teas",
+    category: "botanical-infusions",
     tagline: "A vibrant ruby infusion of hibiscus, berry and green tea.",
     description:
       "Hibiscus and mixed berries steeped with green tea into a vivid ruby cup. Tart, bright and refreshing — a daily ritual with natural antioxidants.",
@@ -73,7 +73,7 @@ export const products = [
     slug: "berry-berry-hibiscus",
     name: "Berry Berry Hibiscus",
     subname: "Hibiscus & Mixed Berry",
-    category: "botanical-teas",
+    category: "botanical-infusions",
     tagline: "A deep berry-hibiscus infusion — tart, vivid, refreshing.",
     description:
       "Hibiscus and mixed berries brewed into a deep, tart cup. Naturally caffeine-free, vivid in colour and refreshing at any temperature.",
@@ -93,7 +93,7 @@ export const products = [
     slug: "lean-ritual",
     name: "Lean Ritual",
     subname: "Herbal Wellness Blend",
-    category: "botanical-teas",
+    category: "botanical-infusions",
     tagline: "A herbal blend formulated for wellness routines.",
     description:
       "A botanical herbal blend. Please consult the product label for complete ingredient and usage information.",
