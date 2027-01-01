@@ -4,7 +4,8 @@ export const recipes = [
     title: "Blue Moon Evening Latte",
     description:
       "A colour-changing latte made with Blue Moon blue pea infusion, oat milk, honey and a pinch of cinnamon. The perfect wind-down drink.",
-    image: "/images/products/blue-moon-blue-pea-spiced-tea-detail.jpg",
+    image: "/images/recipes/blue-moon-evening-latte-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/blue-moon-evening-latte-detail-banner-2520x1080.png",
     time: "5 min",
     servings: "1 cup",
     category: "brew",

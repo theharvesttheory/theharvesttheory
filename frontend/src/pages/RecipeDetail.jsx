@@ -53,7 +53,7 @@ export default function RecipeDetail() {
         <FadeUp>
           <div className="mx-auto mt-10 max-w-[1500px] overflow-hidden px-6 md:px-10 lg:px-16">
             <img
-              src={recipe.image}
+              src={recipe.detailImage || recipe.image}
               alt={recipe.title}
               className="aspect-[21/9] w-full rounded-sm object-cover"
             />
