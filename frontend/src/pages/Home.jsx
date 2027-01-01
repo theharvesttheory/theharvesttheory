@@ -333,25 +333,40 @@ function Testimonials() {
           <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-ink md:text-5xl">
             Stories from our <span className="font-accent italic">community</span>
           </h2>
-          <p className="mt-8 max-w-lg text-base font-light leading-relaxed text-ink/70">
-            Real voices, real experiences. This section will grow as our
-            community shares their stories with The Harvest Theory.
-          </p>
         </FadeUp>
-        <FadeUp delay={0.1}>
-          <div className="mt-14 grid gap-8 md:grid-cols-3">
-            {[0, 1, 2].map((i) => (
-              <div
-                key={i}
-                className="flex aspect-[4/3] items-center justify-center rounded-sm border border-dashed border-ink/15 bg-creamdeep/40"
-              >
-                <p className="px-6 text-center text-sm font-light text-ink/40">
-                  Testimonial coming soon
-                </p>
-              </div>
-            ))}
-          </div>
-        </FadeUp>
+        <div className="mt-14 grid items-center gap-10 lg:grid-cols-3 lg:gap-8">
+          <FadeUp delay={0.1}>
+            <blockquote className="flex h-full flex-col justify-center border border-linewarm bg-creamdeep/40 p-8 md:p-10">
+              <p className="font-accent text-lg italic leading-relaxed text-ink/85 md:text-xl">
+                &ldquo;I&rsquo;ve never before had cacao nibs dipped in honey. The craft of the product is just outstanding.&rdquo;
+              </p>
+              <footer className="mt-6 text-[11px] uppercase tracking-[0.22em] text-olive">
+                Richa Dixit
+              </footer>
+            </blockquote>
+          </FadeUp>
+          <FadeUp delay={0.2}>
+            <div className="aspect-[9/16] max-h-[480px] mx-auto w-full overflow-hidden rounded-sm bg-olivedeep/5">
+              <video
+                src="/videos/testimonial.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                className="h-full w-full object-cover"
+              />
+            </div>
+          </FadeUp>
+          <FadeUp delay={0.3}>
+            <blockquote className="flex h-full flex-col justify-center border border-linewarm bg-creamdeep/40 p-8 md:p-10">
+              <p className="font-accent text-lg italic leading-relaxed text-ink/85 md:text-xl">
+                &ldquo;A botanical infusion so good, you can drink your Hibiscus &amp; Berry infusion and eat the fruits too. Love the redness!&rdquo;
+              </p>
+              <footer className="mt-6 text-[11px] uppercase tracking-[0.22em] text-olive">
+                Sonali Kokra
+              </footer>
+            </blockquote>
+          </FadeUp>
+        </div>
       </div>
     </section>
   );
