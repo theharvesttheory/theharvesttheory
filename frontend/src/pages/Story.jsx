@@ -6,9 +6,9 @@ import { FOUNDERS } from "@/data/site";
 import Seo from "@/components/Seo";
 
 const MUST_EARN = [
-  { title: "Taste", line: "It must be genuinely enjoyable — never something consumed purely because it is considered healthy." },
+  { title: "Taste", line: "It must be genuinely enjoyable  - never something consumed purely because it is considered healthy." },
   { title: "Ingredient quality", line: "We begin with ingredients we are confident enough to stand behind." },
-  { title: "Nutritional purpose", line: "Every product should bring something meaningful to the table — nourishment, function or dietary variety." },
+  { title: "Nutritional purpose", line: "Every product should bring something meaningful to the table  - nourishment, function or dietary variety." },
   { title: "Everyday relevance", line: "Products should fit into real life. We sit between convenience and ceremony." },
   { title: "Sensory appeal", line: "Aroma, colour, texture, taste, presentation and ritual all matter." },
   { title: "Consistency", line: "A dependable experience, supported by disciplined manufacturing and quality control." },
@@ -22,8 +22,8 @@ export default function Story() {
   return (
     <Page className="limewash">
       <Seo
-        title="Our Story — The Harvest Theory"
-        description="The Harvest Theory was founded on a simple belief: that what you eat and drink every day should be genuinely good — in every sense of the word. Meet the founders and the theory behind every harvest."
+        title="Our Story  - The Harvest Theory"
+        description="The Harvest Theory was founded on a simple belief: that what you eat and drink every day should be genuinely good  - in every sense of the word. Meet the founders and the theory behind every harvest."
         canonical="https://theharvesttheory.com/story"
       />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-20 md:px-10 md:pt-40 lg:px-16">
@@ -41,7 +41,7 @@ export default function Story() {
         <FadeUp delay={0.4}>
           <p className="mt-10 max-w-xl text-lg font-light leading-relaxed text-ink/85 md:text-xl">
             The Harvest Theory is a premium food and wellness brand built on a
-            simple belief — that the whole can be greater than the sum of its
+            simple belief  - that the whole can be greater than the sum of its
             parts.
           </p>
         </FadeUp>
@@ -50,7 +50,7 @@ export default function Story() {
       <FadeUp y={40}>
         <img
           src="/images/editorial/story-table.jpg"
-          alt="A formulator's table — jars, bottles, a brass scale and botanicals"
+          alt="A formulator's table  - jars, bottles, a brass scale and botanicals"
           loading="lazy"
           className="h-[380px] w-full object-cover md:h-[560px]"
         />
@@ -71,7 +71,7 @@ export default function Story() {
             <FadeUp delay={0.12}>
               <p className="text-base font-light leading-relaxed text-ink/80 md:text-lg">
                 We saw how easily eating becomes hurried, irregular and
-                thoughtless — food fills us, while nourishing ourselves
+                thoughtless  - food fills us, while nourishing ourselves
                 becomes incidental.
               </p>
               <p className="mt-6 text-base font-light leading-relaxed text-ink/80 md:text-lg">
@@ -103,7 +103,7 @@ export default function Story() {
                     className="aspect-square w-full rounded-sm object-cover"
                   />
                   <figcaption className="mt-3 text-[10px] uppercase tracking-[0.2em] text-ink/40">
-                    Fig. 01 — Mango, at the moment of ripeness
+                    Fig. 01  - Mango, at the moment of ripeness
                   </figcaption>
                 </figure>
               </FadeUp>
@@ -112,7 +112,7 @@ export default function Story() {
               <FadeUp delay={0.1}>
                 <p className="text-base font-light leading-relaxed text-ink/85 md:text-lg">
                   Long before food reaches our tables, an extraordinary chain
-                  of events has already taken place — from the conditions that
+                  of events has already taken place  - from the conditions that
                   allow a plant to grow, to the soil, climate and cultivation
                   that shape it, to the precise moment at which it should be
                   harvested.
@@ -141,7 +141,7 @@ export default function Story() {
                 </p>
                 <p className="mt-8 text-base font-light leading-relaxed text-ink/85 md:text-lg">
                   We start with ingredients that are already remarkable on
-                  their own and bring them together deliberately — for
+                  their own and bring them together deliberately  - for
                   nutrition, flavour, texture, aroma and the experience of
                   eating itself. Because the whole, when thoughtfully
                   constructed, can be greater than its parts.
@@ -199,8 +199,8 @@ export default function Story() {
           </div>
           <FadeUp delay={0.1}>
             <p className="mt-12 max-w-xl text-base font-light leading-relaxed text-ink/80 md:text-lg">
-              Preparation should invite participation — tearing open a package,
-              boiling water, whisking, steeping, stirring — but never become
+              Preparation should invite participation  - tearing open a package,
+              boiling water, whisking, steeping, stirring  - but never become
               burdensome. We want The Harvest Theory to become part of a
               customer&rsquo;s everyday ritual of self-love: a small moment of
               choosing something nourishing, and taking a little time for
@@ -216,7 +216,7 @@ export default function Story() {
             <FadeUp>
               <Eyebrow>Slow time</Eyebrow>
               <p className="mt-8 text-lg font-light leading-relaxed text-ink/88 md:text-xl">
-                Our customer is urban, curious and time-constrained — exploring
+                Our customer is urban, curious and time-constrained  - exploring
                 better food and aspiring to healthier habits, if not always
                 consistently. The experience we want to create feels like slow
                 time: aroma rising from a cup, colour developing, a little
@@ -240,7 +240,7 @@ export default function Story() {
                   className="aspect-square w-full rounded-sm object-cover"
                 />
                 <figcaption className="mt-3 text-[10px] uppercase tracking-[0.2em] text-ink/55">
-                  Fig. 02 — The cup, allowed to wait
+                  Fig. 02  - The cup, allowed to wait
                 </figcaption>
               </figure>
             </FadeUp>

@@ -257,7 +257,7 @@ export default function AdminProducts() {
         {/* Header */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 28, flexWrap: "wrap", gap: 12 }}>
           <div>
-            <p style={{ fontSize: 11, textTransform: "uppercase", letterSpacing: "0.2em", color: "#888", margin: 0 }}>Admin — Staging only</p>
+            <p style={{ fontSize: 11, textTransform: "uppercase", letterSpacing: "0.2em", color: "#888", margin: 0 }}>Admin  - Staging only</p>
             <h1 style={{ fontSize: 26, fontWeight: 300, color: "#242716", margin: "4px 0 0" }}>Product Manager</h1>
           </div>
           <div style={{ display: "flex", gap: 10 }}>
@@ -283,7 +283,7 @@ export default function AdminProducts() {
         {mode && (
           <div style={{ background: "#fff", border: "1px solid #ddd", borderRadius: 4, padding: 28, marginBottom: 28 }}>
             <h2 style={{ margin: "0 0 20px", fontSize: 16, fontWeight: 600, color: "#242716" }}>
-              {mode === "add" ? "Add new product" : `Edit — ${mode.product.name}`}
+              {mode === "add" ? "Add new product" : `Edit  - ${mode.product.name}`}
             </h2>
             <ProductForm
               initial={mode === "add" ? EMPTY_PRODUCT : toFormData(mode.product)}
@@ -325,9 +325,9 @@ export default function AdminProducts() {
                       <div style={{ color: "#888", fontSize: 12, marginTop: 2 }}>{p.subname}</div>
                     </td>
                     <td style={{ padding: "10px 14px", color: "#555" }}>{p.category}</td>
-                    <td style={{ padding: "10px 14px", color: "#555" }}>{p.price || "—"}</td>
-                    <td style={{ padding: "10px 14px", color: "#555" }}>{p.packSize || "—"}</td>
-                    <td style={{ padding: "10px 14px", color: "#888", fontSize: 12 }}>{(p.lifestyle || []).join(", ") || "—"}</td>
+                    <td style={{ padding: "10px 14px", color: "#555" }}>{p.price || " -"}</td>
+                    <td style={{ padding: "10px 14px", color: "#555" }}>{p.packSize || " -"}</td>
+                    <td style={{ padding: "10px 14px", color: "#888", fontSize: 12 }}>{(p.lifestyle || []).join(", ") || " -"}</td>
                     <td style={{ padding: "10px 14px", whiteSpace: "nowrap" }}>
                       <button onClick={() => setMode({ type: "edit", product: p })} style={{ padding: "5px 12px", marginRight: 6, background: "transparent", border: "1px solid #5A5C37", color: "#5A5C37", borderRadius: 3, cursor: "pointer", fontSize: 12, fontWeight: 600 }}>
                         Edit

@@ -66,7 +66,7 @@ export function Page({ children, className = "" }) {
 }
 
 /**
- * Site-wide breadcrumbs. items: [{ to?, label }] — the last item is the
+ * Site-wide breadcrumbs. items: [{ to?, label }]  - the last item is the
  * current page (rendered as plain text, no link).
  */
 export function Breadcrumb({ items = [] }) {

@@ -10,8 +10,8 @@ const PILLARS = [
     title: "Selection & sourcing",
     lead: "It begins with the ingredient.",
     body: [
-      "We begin with ingredients we are confident enough to stand behind — grown well, harvested at the right moment, and chosen for what they individually bring to flavour, nourishment and wellbeing.",
-      "We work close to the source: small growers, gardens and presses we can name — visited and tasted, not just quoted.",
+      "We begin with ingredients we are confident enough to stand behind  - grown well, harvested at the right moment, and chosen for what they individually bring to flavour, nourishment and wellbeing.",
+      "We work close to the source: small growers, gardens and presses we can name  - visited and tasted, not just quoted.",
     ],
     image: "/images/editorial/sourcing.jpg",
     alt: "Hands sorting whole spices and tea leaves over a wooden table",
@@ -21,7 +21,7 @@ const PILLARS = [
     title: "Formulation",
     lead: "The whole, greater than its parts.",
     body: [
-      "We start with ingredients that are already remarkable on their own and bring them together deliberately — for nutrition, flavour, texture, aroma and the experience of eating itself.",
+      "We start with ingredients that are already remarkable on their own and bring them together deliberately  - for nutrition, flavour, texture, aroma and the experience of eating itself.",
       "Short labels and honest ratios. Nothing that needs a footnote.",
     ],
     image: "/images/editorial/philosophy.jpg",
@@ -32,17 +32,17 @@ const PILLARS = [
     title: "Testing & manufacturing",
     lead: "Made to a standard, not to a mood.",
     body: [
-      "Every batch is checked for purity, consistency and taste. Disciplined manufacturing and quality control make sure the cup you loved last month tastes the same today — a dependable experience, batch after batch.",
+      "Every batch is checked for purity, consistency and taste. Disciplined manufacturing and quality control make sure the cup you loved last month tastes the same today  - a dependable experience, batch after batch.",
     ],
     image: "/images/editorial/story-table.jpg",
-    alt: "A formulator's table — jars, bottles, a brass scale and botanicals",
+    alt: "A formulator's table  - jars, bottles, a brass scale and botanicals",
   },
   {
     n: "04",
     title: "Ritual & format",
     lead: "Between convenience and ceremony.",
     body: [
-      "Preparation should invite participation — tearing open a package, boiling water, warming milk, whisking, steeping, stirring — but never become burdensome.",
+      "Preparation should invite participation  - tearing open a package, boiling water, warming milk, whisking, steeping, stirring  - but never become burdensome.",
       "We design contemporary formats that ask just enough of you, and reward the small effort with aroma, colour and flavour.",
     ],
     image: "/images/editorial/ritual-whisk.jpg",
@@ -59,8 +59,8 @@ export default function Approach() {
   return (
     <Page className="limewash">
       <Seo
-        title="Our Approach — The Harvest Theory"
-        description="How we source, formulate and craft every product — from ingredient selection to final formulation. Quality at The Harvest Theory is not a standard; it is earned at every step."
+        title="Our Approach  - The Harvest Theory"
+        description="How we source, formulate and craft every product  - from ingredient selection to final formulation. Quality at The Harvest Theory is not a standard; it is earned at every step."
         canonical="https://theharvesttheory.com/approach"
       />
       <header className="mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">
@@ -79,7 +79,7 @@ export default function Approach() {
         <FadeUp delay={0.4}>
           <p className="mt-8 max-w-lg text-base font-light leading-relaxed text-ink/80 md:text-lg">
             Quality you can taste is mostly a chain of small, unglamorous
-            decisions — made early, made honestly. This is how we make them.
+            decisions  - made early, made honestly. This is how we make them.
           </p>
         </FadeUp>
       </header>
@@ -167,7 +167,7 @@ export default function Approach() {
             <p className="mt-10 max-w-xl text-sm font-light leading-relaxed text-ink/65">
               Laboratory reports, batch-level traceability, manufacturing
               information and export certifications arrive with the next
-              release — the structure is ready for them.
+              release  - the structure is ready for them.
             </p>
           </FadeUp>
         </div>

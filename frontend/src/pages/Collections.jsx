@@ -8,7 +8,7 @@ export default function Collections() {
   return (
     <Page className="limewash">
       <Seo
-        title="Gift Assortments — The Harvest Theory"
+        title="Gift Assortments  - The Harvest Theory"
         description="Curated seasonal gift boxes and tea assortments from The Harvest Theory. Thoughtfully assembled collections of specialty teas and botanical beverages for every occasion."
         canonical="https://theharvesttheory.com/collections"
       />
@@ -28,7 +28,7 @@ export default function Collections() {
         <FadeUp delay={0.4}>
           <p className="mt-8 max-w-lg text-base font-light leading-relaxed text-ink/80 md:text-lg">
             Seasonal gifting experiences built around our teas. Every tea
-            inside is also available individually — the box is simply a
+            inside is also available individually  - the box is simply a
             different way to begin.
           </p>
         </FadeUp>
@@ -96,7 +96,7 @@ export default function Collections() {
               Dressed for <span className="font-accent italic">gifting.</span>
             </h2>
             <p className="mt-6 max-w-lg text-base font-light leading-relaxed text-ink/80">
-              Two boxed tins and a single, in three configurations — our teas,
+              Two boxed tins and a single, in three configurations  - our teas,
               ready to be given.
             </p>
           </FadeUp>

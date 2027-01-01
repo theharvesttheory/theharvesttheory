@@ -23,8 +23,8 @@ export default function Contact() {
   return (
     <Page className="limewash">
       <Seo
-        title="Contact — The Harvest Theory"
-        description="Get in touch with The Harvest Theory — product orders, retail and distribution, corporate gifting, export, collaborations, press and wholesale enquiries welcome."
+        title="Contact  - The Harvest Theory"
+        description="Get in touch with The Harvest Theory  - product orders, retail and distribution, corporate gifting, export, collaborations, press and wholesale enquiries welcome."
         canonical="https://theharvesttheory.com/contact"
       />
       <div className="mx-auto grid max-w-[1500px] gap-16 px-6 pt-32 pb-28 md:px-10 md:pt-40 lg:grid-cols-12 lg:px-16">
@@ -45,7 +45,7 @@ export default function Contact() {
             <p className="mt-8 max-w-md text-base font-light leading-relaxed text-ink/80 md:text-lg">
               Product enquiries, general questions, retail and distribution,
               corporate gifting, export, collaborations, press, wholesale and
-              sourcing — choose a category and drop us an email.
+              sourcing  - choose a category and drop us an email.
             </p>
           </FadeUp>
           <FadeUp delay={0.5}>

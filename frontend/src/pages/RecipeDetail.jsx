@@ -34,7 +34,7 @@ export default function RecipeDetail() {
   return (
     <Page className="limewash">
       <Seo
-        title={`${recipe.title} — Recipes & Rituals — The Harvest Theory`}
+        title={`${recipe.title}  - Recipes & Rituals  - The Harvest Theory`}
         description={recipe.description}
         canonical={`https://theharvesttheory.com/recipes/${recipe.slug}`}
       />

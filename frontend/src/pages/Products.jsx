@@ -55,8 +55,8 @@ export default function Products() {
   return (
     <Page className="limewash">
       <Seo
-        title="Products — The Harvest Theory"
-        description="Explore our full pantry — botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods. Grown well, formulated with intent."
+        title="Products  - The Harvest Theory"
+        description="Explore our full pantry  - botanical beverages, specialty teas, ceremonial matcha, functional mushroom coffee and traditional nutritional foods. Grown well, formulated with intent."
         canonical="https://theharvesttheory.com/products"
       />
       <header className="relative overflow-hidden mx-auto max-w-[1500px] px-6 pt-32 pb-16 md:px-10 md:pt-40 lg:px-16">

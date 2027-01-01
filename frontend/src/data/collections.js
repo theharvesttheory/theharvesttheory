@@ -1,6 +1,6 @@
 import { products } from "./products";
 
-// Curated seasonal boxes. Products inside remain individually purchasable —
+// Curated seasonal boxes. Products inside remain individually purchasable  -
 // edit productSlugs to change a box's composition. One product can sit in
 // multiple collections; no duplicate product records are created.
 export const collections = [
@@ -9,7 +9,7 @@ export const collections = [
     name: "Sacred Spring",
     tagline: "A seasonal curated box for the season of renewal.",
     description:
-      "Six blends chosen for the turning of the season — floral, bright and restorative. Hibiscus and cranberry, blueberry and warm spices, green tea and turmeric, Darjeeling black tea, chamomile and lavender, mint and lemongrass.",
+      "Six blends chosen for the turning of the season  - floral, bright and restorative. Hibiscus and cranberry, blueberry and warm spices, green tea and turmeric, Darjeeling black tea, chamomile and lavender, mint and lemongrass.",
     image: "/images/products/sacred-spring-box.jpg",
     note: "Available individually in 50 g packs, or as part of our seasonal curated boxes.",
     productSlugs: [
@@ -26,7 +26,7 @@ export const collections = [
     name: "Nexus",
     tagline: "A curated box of slow evenings and quiet ceremony.",
     description:
-      "Four blends built around ritual — the colour-changing blues, a perfumed floral medley and a proper masala chai. Made for taking your time.",
+      "Four blends built around ritual  - the colour-changing blues, a perfumed floral medley and a proper masala chai. Made for taking your time.",
     image: "/images/products/nexus-box.jpg",
     note: "Available individually in 50 g packs, or as part of our seasonal curated boxes.",
     productSlugs: [

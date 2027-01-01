@@ -57,8 +57,8 @@ export default function Journal() {
   return (
     <Page className="limewash">
       <Seo
-        title="The Harvest Journal — Tea, Ingredients & Ritual"
-        description="Stories about what we grow, what we drink, and why it matters — tea, ingredients, provenance and everyday rituals from The Harvest Theory."
+        title="The Harvest Journal  - Tea, Ingredients & Ritual"
+        description="Stories about what we grow, what we drink, and why it matters  - tea, ingredients, provenance and everyday rituals from The Harvest Theory."
         jsonLd={landingJsonLd}
       />
 

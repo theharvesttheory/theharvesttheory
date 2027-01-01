@@ -18,7 +18,7 @@ export const recipes = [
     ],
     steps: [
       "Steep one teaspoon of Blue Moon in 80 ml of hot water for four minutes. The liquid will turn a deep indigo.",
-      "Warm the oat milk gently in a small saucepan or with a milk frother — do not boil.",
+      "Warm the oat milk gently in a small saucepan or with a milk frother  - do not boil.",
       "Strain the concentrate into your favourite mug.",
       "Stir in the honey until dissolved.",
       "Pour the warm, frothed oat milk over the infusion slowly. Watch the colour blend.",
@@ -51,7 +51,7 @@ export const recipes = [
       "Seal and refrigerate for at least eight hours, or overnight.",
       "Strain into two tall glasses filled with ice.",
       "Squeeze a lemon wedge into each glass and drop it in.",
-      "Sweeten lightly with honey or agave if you like — the natural tartness is the point.",
+      "Sweeten lightly with honey or agave if you like  - the natural tartness is the point.",
     ],
     tips: [
       "Cold brewing keeps the green tea smooth and free of bitterness, while the hibiscus colours the water a deep ruby.",
@@ -62,7 +62,7 @@ export const recipes = [
     slug: "silver-serenity-mindful-steep",
     title: "Silver Serenity Mindful Steep",
     description:
-      "A deliberate, unhurried brewing guide for Indian silver needle white tea. The gentlest cup you can make — rewarding patience with sweetness and subtlety.",
+      "A deliberate, unhurried brewing guide for Indian silver needle white tea. The gentlest cup you can make  - rewarding patience with sweetness and subtlety.",
     image: "/images/editorial/ritual-pour.jpg",
     time: "10 min",
     servings: "1 cup",
@@ -70,18 +70,18 @@ export const recipes = [
     productSlugs: ["silver-serenity-indian-silver-needle-white-tea"],
     ingredients: [
       "1 tsp Silver Serenity Indian Silver Needle White Tea",
-      "200 ml water heated to 75–80°C",
+      "200 ml water heated to 75-80°C",
     ],
     steps: [
-      "Boil your water, then let it cool for two to three minutes until it reaches 75–80°C. White tea is delicate — boiling water will scald the buds.",
+      "Boil your water, then let it cool for two to three minutes until it reaches 75-80°C. White tea is delicate  - boiling water will scald the buds.",
       "Place one teaspoon of silver needle buds in a clear glass cup or gaiwan so you can watch them unfurl.",
       "Pour the water gently over the buds. Do not stir.",
       "Cover and steep for three to four minutes. The buds will slowly sink and release a pale golden liquor.",
       "Sip slowly. Notice the sweetness, the hay-like softness, the clean finish.",
-      "These leaves reward multiple steeps — add fresh water at the same temperature for a second and third infusion, adding thirty seconds each time.",
+      "These leaves reward multiple steeps  - add fresh water at the same temperature for a second and third infusion, adding thirty seconds each time.",
     ],
     tips: [
-      "A glass vessel lets you see the buds open — part of the experience.",
+      "A glass vessel lets you see the buds open  - part of the experience.",
       "Silver needle improves with each steep. The second infusion is often the most expressive.",
     ],
   },
@@ -98,7 +98,7 @@ export const recipes = [
     ingredients: [
       "2 tsp Berry Berry Hibiscus",
       "400 ml cold water",
-      "4–5 fresh mint leaves",
+      "4-5 fresh mint leaves",
       "100 ml sparkling water",
       "Ice cubes",
       "Honey to taste (optional)",
@@ -111,7 +111,7 @@ export const recipes = [
       "Sweeten with honey if desired, and garnish with a sprig of fresh mint.",
     ],
     tips: [
-      "The natural tartness of hibiscus pairs well with a small amount of honey — start with half a teaspoon and taste.",
+      "The natural tartness of hibiscus pairs well with a small amount of honey  - start with half a teaspoon and taste.",
     ],
   },
   {
@@ -135,7 +135,7 @@ export const recipes = [
       "Steep one teaspoon of Blue Moon in 60 ml of hot water for four minutes. Strain.",
       "Warm the milk in a small saucepan over low heat. Add the turmeric and stir gently.",
       "Once the milk is warm (not boiling), pour it into a mug.",
-      "Add the Blue Moon concentrate and stir — the colour will shift as it blends with the golden milk.",
+      "Add the Blue Moon concentrate and stir  - the colour will shift as it blends with the golden milk.",
       "Stir in the honey. Drink slowly, at least thirty minutes before bed.",
     ],
     tips: [
@@ -161,13 +161,13 @@ export const recipes = [
       "1 tsp honey (optional)",
     ],
     steps: [
-      "Blend the frozen banana, milk and nut butter until thick and smooth. Keep it thick — add liquid sparingly.",
+      "Blend the frozen banana, milk and nut butter until thick and smooth. Keep it thick  - add liquid sparingly.",
       "Pour into a wide bowl.",
       "Top with a generous scattering of Honey-Kissed Cacao Nibs, fresh fruit slices and a drizzle of honey if you like.",
       "Eat with a spoon, working from the edges inward.",
     ],
     tips: [
-      "The cacao nibs add crunch and bittersweet depth against the sweet frozen base — don't skip them.",
+      "The cacao nibs add crunch and bittersweet depth against the sweet frozen base  - don't skip them.",
       "For extra thickness, freeze the banana for at least four hours before blending.",
     ],
   },
@@ -175,7 +175,7 @@ export const recipes = [
     slug: "ragi-cacao-morning-porridge",
     title: "Ragi Cacao Morning Porridge",
     description:
-      "Warm oat porridge enriched with crumbled Cacao & Ragi Bites — a traditional Indian grain meeting a cosy morning bowl.",
+      "Warm oat porridge enriched with crumbled Cacao & Ragi Bites  - a traditional Indian grain meeting a cosy morning bowl.",
     image: "/images/editorial/sourcing.jpg",
     time: "12 min",
     servings: "1 bowl",
@@ -184,13 +184,13 @@ export const recipes = [
     ingredients: [
       "40 g rolled oats",
       "200 ml milk or water",
-      "3–4 Cacao & Ragi Bites, roughly crumbled",
+      "3-4 Cacao & Ragi Bites, roughly crumbled",
       "1 tsp honey or jaggery",
       "A pinch of cardamom powder",
       "A few slices of banana (optional)",
     ],
     steps: [
-      "Cook the oats with milk or water over medium heat, stirring often, until thick and creamy — about five minutes.",
+      "Cook the oats with milk or water over medium heat, stirring often, until thick and creamy  - about five minutes.",
       "Remove from heat and stir in the cardamom powder.",
       "Transfer to a bowl and top with the crumbled Cacao & Ragi Bites.",
       "Drizzle with honey or jaggery, add banana slices if you like, and serve warm.",
@@ -210,7 +210,7 @@ export const recipes = [
     category: "cacao",
     productSlugs: ["ruby-cacao-preserve"],
     ingredients: [
-      "3–4 tbsp Ruby & Cacao Preserve",
+      "3-4 tbsp Ruby & Cacao Preserve",
       "A wedge of aged cheddar or gouda",
       "A soft cheese (brie or goat cheese)",
       "A handful of walnuts or almonds",
@@ -219,14 +219,14 @@ export const recipes = [
     ],
     steps: [
       "Spoon the Ruby & Cacao Preserve into a small bowl and place it at the centre of a wooden board.",
-      "Arrange the cheeses on opposite sides — one hard, one soft.",
+      "Arrange the cheeses on opposite sides  - one hard, one soft.",
       "Scatter the nuts and dried fruit in the gaps.",
       "Fan out the crackers or bread along one edge.",
       "To eat: spread a little preserve over a cracker with cheese. The tartness of the hibiscus cuts through the richness of the cheese.",
     ],
     tips: [
       "The preserve's tartness works best against rich, aged cheeses. The contrast is the point.",
-      "Serve at room temperature — the cheese and preserve both express more flavour warm.",
+      "Serve at room temperature  - the cheese and preserve both express more flavour warm.",
     ],
   },
   {
@@ -251,7 +251,7 @@ export const recipes = [
       "Place one teaspoon of Blue Moon in a clear cup or teapot. Pour the water over it slowly.",
       "While it steeps for four minutes, sit still. Notice the colour deepening in the cup.",
       "Strain and hold the cup with both hands. Take the first sip before you do anything else.",
-      "If you keep a journal, now is a good time. Write three things from the day — without judgment.",
+      "If you keep a journal, now is a good time. Write three things from the day  - without judgment.",
       "Finish the cup slowly. When it is empty, the day is done.",
     ],
     tips: [
@@ -262,7 +262,7 @@ export const recipes = [
     slug: "weekend-morning-ritual",
     title: "Weekend Morning Ritual",
     description:
-      "A slow Saturday or Sunday built around a tall glass of Ruby Radiance. No rush, no routine — just a bright start and a proper breakfast.",
+      "A slow Saturday or Sunday built around a tall glass of Ruby Radiance. No rush, no routine  - just a bright start and a proper breakfast.",
     image: "/images/editorial/hero.jpg",
     time: "30 min",
     servings: "1 person",
@@ -277,14 +277,14 @@ export const recipes = [
     ],
     steps: [
       "Steep two teaspoons of Ruby Radiance in 400 ml of just-boiled water for four minutes.",
-      "While it steeps, prepare your breakfast — toast, eggs, fruit, whatever your weekend calls for.",
+      "While it steeps, prepare your breakfast  - toast, eggs, fruit, whatever your weekend calls for.",
       "Strain the tea into a tall glass. Squeeze in the lemon wedge.",
       "If you prefer it iced: let the tea cool for a few minutes, then pour it over a glass of ice.",
       "Sit at a table, not a desk. Eat and drink slowly. This is the difference between a weekday and a weekend.",
       "Have a second cup if you like. The leaves can steep again.",
     ],
     tips: [
-      "Ruby Radiance gets more tart in a second steep — which pairs well with richer breakfast foods.",
+      "Ruby Radiance gets more tart in a second steep  - which pairs well with richer breakfast foods.",
     ],
   },
   {
@@ -300,22 +300,22 @@ export const recipes = [
     ingredients: [
       "1 generous tsp Silver Serenity Indian Silver Needle White Tea",
       "A glass gaiwan, glass teapot, or any clear vessel",
-      "Water heated to 75–80°C",
+      "Water heated to 75-80°C",
       "A quiet, uncluttered space",
     ],
     steps: [
-      "Choose a clean, quiet spot. Set out your cup and vessel. Remove distractions — this is not a background drink.",
-      "Heat your water to 75–80°C. If you do not have a thermometer, bring to a boil and wait three minutes.",
-      "Place the tea buds in the vessel. Take a moment to look at them — the silvery down, the slender shape.",
+      "Choose a clean, quiet spot. Set out your cup and vessel. Remove distractions  - this is not a background drink.",
+      "Heat your water to 75-80°C. If you do not have a thermometer, bring to a boil and wait three minutes.",
+      "Place the tea buds in the vessel. Take a moment to look at them  - the silvery down, the slender shape.",
       "Pour the water gently. Watch the buds float, then slowly sink. Steep for three minutes.",
-      "Pour the first cup. Hold it. Smell it before you drink. The first steep is the softest — hay, honey, a whisper of sweetness.",
+      "Pour the first cup. Hold it. Smell it before you drink. The first steep is the softest  - hay, honey, a whisper of sweetness.",
       "For the second steep, pour fresh water at the same temperature. Steep for three and a half minutes. This steep is often the most flavourful.",
-      "For the third steep, extend to four minutes. The character shifts — a little more body, a little less sweetness.",
+      "For the third steep, extend to four minutes. The character shifts  - a little more body, a little less sweetness.",
       "When the third cup is finished, the ceremony is done. Notice how you feel compared to when you sat down.",
     ],
     tips: [
       "White tea rewards your patience. Each steep reveals something the last one held back.",
-      "A glass vessel is not just aesthetic — watching the buds unfurl is part of the mindfulness.",
+      "A glass vessel is not just aesthetic  - watching the buds unfurl is part of the mindfulness.",
     ],
   },
 ];

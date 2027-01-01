@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-// Full-screen loading moment: an ingredient still-life treated like a watermark —
+// Full-screen loading moment: an ingredient still-life treated like a watermark  -
 // "These are the parts. The theory is what we do with them."
 export default function Preloader() {
   return (

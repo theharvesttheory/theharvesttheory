@@ -80,7 +80,7 @@ export default function ProductDetail() {
   return (
     <Page className="limewash">
       <Seo
-        title={`${p.name} — The Harvest Theory`}
+        title={`${p.name}  - The Harvest Theory`}
         description={p.tagline ? `${p.tagline} ${p.description}`.slice(0, 160) : p.description.slice(0, 160)}
         image={`${BASE_URL}${p.image}`}
         canonical={`${BASE_URL}/products/${p.slug}`}
@@ -163,14 +163,14 @@ export default function ProductDetail() {
                   <ListRow items={p.benefits} />
                 </DetailRow>
                 <DetailRow label="Pack size" testid="product-packsize">
-                  <p className="font-light text-ink/88">{p.packSize || "—"}</p>
+                  <p className="font-light text-ink/88">{p.packSize || " -"}</p>
                 </DetailRow>
                 <DetailRow label="Price" testid="product-price">
                   <p className="font-light text-ink/88">Price on request</p>
                 </DetailRow>
                 <DetailRow label="Provenance" testid="product-provenance">
                   <p className="font-light leading-relaxed text-ink/70">
-                    {p.provenance || "Provenance details are being documented — coming soon."}
+                    {p.provenance || "Provenance details are being documented  - coming soon."}
                   </p>
                 </DetailRow>
                 <DetailRow label="Reviews" testid="product-reviews">

@@ -1,4 +1,4 @@
-// Lifestyle groups — alternate way to browse the catalogue.
+// Lifestyle groups  - alternate way to browse the catalogue.
 // Membership mapping lives on each product (its `lifestyle` array), so a product
 // can belong to multiple groups. Add a group here and tag products to extend.
 export const lifestyles = [

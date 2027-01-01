@@ -22,13 +22,13 @@ const SHOP_BY = [
   {
     id: "leaf-teas",
     label: "Leaf Teas",
-    description: "Single-origin, minimally processed leaves — pure and unhurried.",
+    description: "Single-origin, minimally processed leaves  - pure and unhurried.",
     image: "/images/products/silver-serenity-indian-silver-needle-white-tea.jpg",
   },
   {
     id: "cacao",
     label: "Cacao Products",
-    description: "Nibs, bites and preserves — rooted in cacao, finished with intent.",
+    description: "Nibs, bites and preserves  - rooted in cacao, finished with intent.",
     image: "/images/products/honey-kissed-cacao-nibs.jpg",
   },
 ];
@@ -253,7 +253,7 @@ function QuizTeaser() {
           <FadeUp delay={0.15}>
             <img
               src="/images/editorial/ingredients-macro.jpg"
-              alt="Botanical ingredients — leaves, petals and spices"
+              alt="Botanical ingredients  - leaves, petals and spices"
               loading="lazy"
               className="aspect-[4/3] w-full rounded-sm object-cover"
             />
@@ -374,12 +374,12 @@ function OurTheory() {
           <FadeUp delay={0.16}>
             <p className="mt-10 max-w-xl text-base md:text-lg font-light leading-relaxed text-ink/80">
               Long before food reaches our tables, an extraordinary sequence has
-              already taken place — cultivation, climate, soil, maturity,
+              already taken place  - cultivation, climate, soil, maturity,
               harvest, handling, preparation and formulation. Timing matters.
             </p>
             <p className="mt-6 max-w-xl text-base md:text-lg font-light leading-relaxed text-ink/80">
               We start with ingredients that are remarkable individually and
-              bring them together deliberately — because when thoughtfully
+              bring them together deliberately  - because when thoughtfully
               constructed,{" "}
               <span className="font-accent italic text-ink">
                 the whole can be greater than the sum of its parts.
@@ -514,8 +514,8 @@ export default function Home() {
   return (
     <Page className="limewash">
       <Seo
-        title="The Harvest Theory — Nourishment, by intent"
-        description="A premium food and wellness house from India. Botanical teas, leaf teas, cacao products and curated gifting — thoughtfully formulated."
+        title="The Harvest Theory  - Nourishment, by intent"
+        description="A premium food and wellness house from India. Botanical teas, leaf teas, cacao products and curated gifting  - thoughtfully formulated."
         canonical="https://theharvesttheory.com/"
       />
       <Hero />

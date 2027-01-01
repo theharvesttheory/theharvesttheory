@@ -14,7 +14,7 @@ export default function CollectionDetail() {
   return (
     <Page className="limewash">
       <Seo
-        title={`${collection.name} — Gift Assortments — The Harvest Theory`}
+        title={`${collection.name}  - Gift Assortments  - The Harvest Theory`}
         description={collection.description.slice(0, 160)}
         image={`https://theharvesttheory.com${collection.image}`}
         canonical={`https://theharvesttheory.com/collections/${collection.slug}`}

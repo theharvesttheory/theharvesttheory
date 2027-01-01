@@ -176,7 +176,7 @@ export default function Quiz() {
   return (
     <Page className="limewash">
       <Seo
-        title="Find Your Kind of Goodness — The Harvest Theory"
+        title="Find Your Kind of Goodness  - The Harvest Theory"
         description="Take a quick quiz to discover which products from The Harvest Theory suit your taste, your routine and your day."
         canonical="https://theharvesttheory.com/quiz"
       />

@@ -78,7 +78,7 @@ export default function Nav() {
             to="/"
             data-testid="nav-logo-home"
             className="flex items-center"
-            aria-label="The Harvest Theory — home"
+            aria-label="The Harvest Theory  - home"
           >
             <Logo className="h-14 md:h-16 w-auto" />
           </Link>

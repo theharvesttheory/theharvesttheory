@@ -50,7 +50,7 @@ export default function Recipes() {
   return (
     <Page className="limewash">
       <Seo
-        title="Recipes & Rituals — The Harvest Theory"
+        title="Recipes & Rituals  - The Harvest Theory"
         description="Original recipes and rituals using The Harvest Theory's botanical teas, leaf teas and cacao products. Practical ways to enjoy every product."
         canonical="https://theharvesttheory.com/recipes"
       />
@@ -70,7 +70,7 @@ export default function Recipes() {
               <span className="font-accent italic">Rituals</span>
             </h1>
             <p className="mt-6 max-w-xl text-base md:text-lg font-light leading-relaxed text-ink/80">
-              Practical ways to enjoy our products — lattes, cold brews,
+              Practical ways to enjoy our products  - lattes, cold brews,
               smoothie bowls, cheese boards and slow rituals for the
               morning, evening or whenever the day asks you to pause.
             </p>

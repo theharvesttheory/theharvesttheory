@@ -102,7 +102,7 @@ export default function Footer() {
               <ul className="mt-6 space-y-3 font-light">
                 {social.map((s) => (
                   <li key={s.label}>
-                    {s.to ? <a href={s.to} data-testid={s.testid} className="text-cream/90 hover:text-gold">{s.label}</a> : <span data-testid={s.testid} className="text-cream/70">{s.label} — coming soon</span>}
+                    {s.to ? <a href={s.to} data-testid={s.testid} className="text-cream/90 hover:text-gold">{s.label}</a> : <span data-testid={s.testid} className="text-cream/70">{s.label}  - coming soon</span>}
                   </li>
                 ))}
                 <li>
@@ -116,7 +116,7 @@ export default function Footer() {
         <div className="mt-16 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-cream/10 pt-8">
           {legal.map(l => {
             const props = {"data-testid":`footer-legal-${l.label.toLowerCase().replace(/\s+&?\s*/g,"-")}`,className:"text-[11px] uppercase tracking-[0.18em] text-cream/70"};
-            return l.to ? <Link key={l.label} to={l.to} {...props}>{l.label}</Link> : <span key={l.label} {...props}>{l.label} — coming soon</span>;
+            return l.to ? <Link key={l.label} to={l.to} {...props}>{l.label}</Link> : <span key={l.label} {...props}>{l.label}  - coming soon</span>;
           })}
         </div>
 

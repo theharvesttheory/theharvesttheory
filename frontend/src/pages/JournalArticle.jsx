@@ -264,7 +264,7 @@ export default function JournalArticle() {
                   ))}
                 </ul>
                 <p className="mt-5 text-xs font-light leading-relaxed text-ink/55">
-                  We write about ingredients the way we source them — carefully. Where a claim touches
+                  We write about ingredients the way we source them  - carefully. Where a claim touches
                   health, we report what tradition says and what research has examined, and we leave
                   the rest to your tea. Nothing here is medical advice.
                 </p>

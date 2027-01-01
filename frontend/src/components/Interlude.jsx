@@ -1,7 +1,7 @@
 import { FadeUp } from "./Reveal";
 
 /**
- * Scroll interlude — a quiet full-width pause that breaks long pages.
+ * Scroll interlude  - a quiet full-width pause that breaks long pages.
  * word: giant ghost italic word behind; phrase: the one line you read.
  * Interim device: remove usages (or this file) to revert entirely.
  */

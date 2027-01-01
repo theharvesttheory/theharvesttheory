@@ -483,7 +483,7 @@ export default function AdminJournal() {
       <div style={{ maxWidth: 1100, margin: "0 auto" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 28, flexWrap: "wrap", gap: 12 }}>
           <div>
-            <p style={{ fontSize: 11, textTransform: "uppercase", letterSpacing: "0.2em", color: "#888", margin: 0 }}>Admin — Staging only</p>
+            <p style={{ fontSize: 11, textTransform: "uppercase", letterSpacing: "0.2em", color: "#888", margin: 0 }}>Admin  - Staging only</p>
             <h1 style={{ fontSize: 26, fontWeight: 300, color: "#242716", margin: "4px 0 0" }}>Journal Manager</h1>
           </div>
           <div style={{ display: "flex", gap: 10 }}>
@@ -513,7 +513,7 @@ export default function AdminJournal() {
         {mode && (
           <div style={{ background: "#fff", border: "1px solid #ddd", borderRadius: 4, padding: 28, marginBottom: 28 }}>
             <h2 style={{ margin: "0 0 20px", fontSize: 16, fontWeight: 600, color: "#242716" }}>
-              {mode === "add" ? "Add new article" : `Edit — ${mode.article.title}`}
+              {mode === "add" ? "Add new article" : `Edit  - ${mode.article.title}`}
             </h2>
             <ArticleForm
               initial={mode === "add" ? EMPTY_ARTICLE : toFormData(mode.article)}
@@ -552,7 +552,7 @@ export default function AdminJournal() {
                     </td>
                     <td style={{ padding: "10px 14px", color: "#555" }}>{a.category}</td>
                     <td style={{ padding: "10px 14px", color: "#555" }}>{a.date}</td>
-                    <td style={{ padding: "10px 14px", color: "#555" }}>{a.featured ? "★" : "—"}</td>
+                    <td style={{ padding: "10px 14px", color: "#555" }}>{a.featured ? "★" : " -"}</td>
                     <td style={{ padding: "10px 14px", whiteSpace: "nowrap" }}>
                       <button onClick={() => setMode({ type: "edit", article: a })} style={{ padding: "5px 12px", marginRight: 6, background: "transparent", border: "1px solid #5A5C37", color: "#5A5C37", borderRadius: 3, cursor: "pointer", fontSize: 12, fontWeight: 600 }}>
                         Edit
