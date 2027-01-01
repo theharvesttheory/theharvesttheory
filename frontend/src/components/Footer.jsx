@@ -16,7 +16,7 @@ const explore = [
 ];
 
 const trust = [
-  { label: "FSSAI details", value: "License no. to be displayed" },
+  { label: "FSSAI Reg. No.", value: "21226179002408" },
   { label: "Certifications", value: "Details coming soon" },
   { label: "Retail / Distributor enquiries", to: "/contact" },
   { label: "Export enquiries", to: "/contact" },
