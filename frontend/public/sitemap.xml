@@ -6,9 +6,12 @@
   <url><loc>https://theharvesttheory.com/products</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://theharvesttheory.com/collections</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://theharvesttheory.com/journal</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://theharvesttheory.com/approach</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theharvesttheory.com/story</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theharvesttheory.com/quiz</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theharvesttheory.com/contact</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 
   <!-- Products -->
   <url><loc>https://theharvesttheory.com/products/blue-moon-blue-pea-spiced-tea</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -31,5 +34,18 @@
   <url><loc>https://theharvesttheory.com/journal/hibiscus-tart-crimson-and-unmistakable</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theharvesttheory.com/journal/there-is-more-to-mint-tea-than-mint</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theharvesttheory.com/journal/what-exactly-are-you-drinking-when-you-drink-a-flower</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+
+  <!-- Recipes -->
+  <url><loc>https://theharvesttheory.com/recipes/blue-moon-evening-latte</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/ruby-radiance-sunrise-cooler</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/silver-serenity-mindful-steep</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/berry-hibiscus-refresher</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/blue-moon-moon-milk</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/cacao-nib-smoothie-bowl</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/ragi-cacao-morning-porridge</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/ruby-preserve-cheese-board</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/the-evening-wind-down</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/weekend-morning-ritual</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theharvesttheory.com/recipes/the-tea-ceremony-for-one</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
 </urlset>
