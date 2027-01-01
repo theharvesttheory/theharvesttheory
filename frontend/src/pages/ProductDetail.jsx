@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { toast } from "sonner";
 import { FadeUp, Page, EASE, Breadcrumb } from "@/components/Reveal";
 import { categoryLabel, products as staticProducts } from "@/data/products";
 import { lifestyleLabel } from "@/data/lifestyles";
@@ -12,7 +11,6 @@ import { apiFetchProducts } from "@/api/products";
 const BASE_URL = "https://theharvesttheory.com";
 
 function productJsonLd(p) {
-  const priceMatch = p.price ? p.price.replace(/[^\d.]/g, "") : null;
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -23,15 +21,6 @@ function productJsonLd(p) {
         image: `${BASE_URL}${p.image}`,
         brand: { "@type": "Brand", name: "The Harvest Theory" },
         category: p.category,
-        ...(priceMatch && {
-          offers: {
-            "@type": "Offer",
-            price: priceMatch,
-            priceCurrency: "INR",
-            availability: "https://schema.org/InStock",
-            url: `${BASE_URL}/products/${p.slug}`,
-          },
-        }),
       },
       {
         "@type": "BreadcrumbList",
@@ -177,7 +166,7 @@ export default function ProductDetail() {
                   <p className="font-light text-ink/88">{p.packSize || "—"}</p>
                 </DetailRow>
                 <DetailRow label="Price" testid="product-price">
-                  <p className="font-light text-ink/88">{p.price || "—"}</p>
+                  <p className="font-light text-ink/88">Price on request</p>
                 </DetailRow>
                 <DetailRow label="Provenance" testid="product-provenance">
                   <p className="font-light leading-relaxed text-ink/70">
@@ -191,31 +180,19 @@ export default function ProductDetail() {
 
               <FadeUp>
                 <div className="mt-10 flex flex-wrap items-center gap-4 md:gap-6">
-                  {p.price ? (
-                    <p
-                      data-testid="product-detail-cta-price"
-                      className="font-display text-xl font-light tracking-tight text-ink md:text-2xl"
-                    >
-                      {p.price}
-                    </p>
-                  ) : null}
-                  <button
-                    data-testid="product-buy-button"
-                    onClick={() =>
-                      toast("Ordering will be available shortly.", {
-                        description: `${p.name} — we'll let you know the moment it opens.`,
-                      })
-                    }
+                  <a
+                    href={`mailto:contact@theharvesttheory.com?subject=${encodeURIComponent(`Product Enquiry: ${p.name}`)}&body=${encodeURIComponent(`Hi,\n\nI'd like to know more about ${p.name}.\n\n`)}`}
+                    data-testid="product-enquire-link"
                     className="btn-primary"
                   >
-                    Order — Coming Soon
-                  </button>
+                    Enquire About This Product
+                  </a>
                   <Link
-                    to={`/contact?type=product-orders&item=${encodeURIComponent(p.name)}`}
-                    data-testid="product-enquire-link"
+                    to="/contact"
+                    data-testid="product-contact-link"
                     className="btn-ghost"
                   >
-                    Enquire About This Product
+                    Other Enquiries
                   </Link>
                 </div>
               </FadeUp>
