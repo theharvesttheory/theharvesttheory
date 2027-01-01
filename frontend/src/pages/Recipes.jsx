@@ -30,7 +30,7 @@ function RecipeCard({ recipe }) {
         </span>
         <span className="text-ink/30">·</span>
         <span className="text-[10px] uppercase tracking-[0.22em] text-ink/50">
-          {recipe.category === "ritual" ? "Ritual" : recipe.category === "tea" ? "Tea" : "Cacao"}
+          {recipe.category === "ritual" ? "Ritual" : recipe.category === "brew" ? "Brew" : "Cacao"}
         </span>
       </div>
       <h3 className="mt-2 font-display text-xl font-light tracking-tight text-ink transition-colors duration-300 group-hover:text-olive md:text-2xl">

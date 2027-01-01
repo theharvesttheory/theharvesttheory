@@ -7,7 +7,7 @@ import { recipeBySlug, recipes } from "@/data/recipes";
 import { productBySlug } from "@/data/products";
 import Seo from "@/components/Seo";
 
-const CATEGORY_LABEL = { tea: "Tea Recipe", cacao: "Cacao Recipe", ritual: "Ritual" };
+const CATEGORY_LABEL = { brew: "Brew", cacao: "Cacao Recipe", ritual: "Ritual" };
 
 export default function RecipeDetail() {
   const { slug } = useParams();
