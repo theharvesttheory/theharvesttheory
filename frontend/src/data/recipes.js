@@ -35,7 +35,8 @@ export const recipes = [
     title: "Ruby Radiance Sunrise Cooler",
     description:
       "Ruby Radiance hibiscus berry green tea cold-brewed overnight, then served tall over ice with a wedge of lemon. A vivid, tart start to the day.",
-    image: "/images/products/ruby-radiance-hibiscus-berry-green-tea-detail.jpg",
+    image: "/images/recipes/ruby-radiance-sunrise-cooler-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/ruby-radiance-sunrise-cooler-detail-banner-2520x1080.png",
     time: "8 hours (cold brew)",
     servings: "2 glasses",
     category: "brew",
@@ -64,7 +65,8 @@ export const recipes = [
     title: "Silver Serenity Mindful Steep",
     description:
       "A deliberate, unhurried brewing guide for Indian silver needle white tea. The gentlest cup you can make  - rewarding patience with sweetness and subtlety.",
-    image: "/images/products/silver-serenity-indian-silver-needle-white-tea-detail.jpg",
+    image: "/images/recipes/silver-serenity-mindful-steep-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/silver-serenity-mindful-steep-detail-banner-2520x1080.png",
     time: "10 min",
     servings: "1 cup",
     category: "brew",
@@ -91,7 +93,8 @@ export const recipes = [
     title: "Berry Hibiscus Refresher",
     description:
       "Berry Berry Hibiscus cold-brewed with fresh mint and a touch of sparkling water. A caffeine-free cooler for warm afternoons.",
-    image: "/images/products/berry-berry-hibiscus-detail.jpg",
+    image: "/images/recipes/berry-hibiscus-refresher-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/berry-hibiscus-refresher-detail-banner-2520x1080.png",
     time: "6 hours (cold brew)",
     servings: "2 glasses",
     category: "brew",
@@ -120,7 +123,8 @@ export const recipes = [
     title: "Blue Moon Moon Milk",
     description:
       "A soothing bedtime drink made with Blue Moon, warm milk, a pinch of turmeric and honey. Colour-changing comfort before sleep.",
-    image: "/images/products/blue-moon-blue-pea-spiced-tea.jpg",
+    image: "/images/recipes/blue-moon-moon-milk-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/blue-moon-moon-milk-detail-banner-2520x1080.png",
     time: "8 min",
     servings: "1 cup",
     category: "brew",
@@ -148,7 +152,8 @@ export const recipes = [
     title: "Cacao Nib Smoothie Bowl",
     description:
       "A thick, frozen smoothie bowl topped generously with Honey-Kissed Cacao Nibs, banana and seasonal fruit. Breakfast that feels like a reward.",
-    image: "/images/products/honey-kissed-cacao-nibs-detail.jpg",
+    image: "/images/recipes/cacao-nib-smoothie-bowl-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/cacao-nib-smoothie-bowl-detail-banner-2520x1080.png",
     time: "10 min",
     servings: "1 bowl",
     category: "cacao",
@@ -177,7 +182,8 @@ export const recipes = [
     title: "Ragi Cacao Morning Porridge",
     description:
       "Warm oat porridge enriched with crumbled Cacao & Ragi Bites  - a traditional Indian grain meeting a cosy morning bowl.",
-    image: "/images/products/cacao-ragi-bites-detail.jpg",
+    image: "/images/recipes/ragi-cacao-morning-porridge-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/ragi-cacao-morning-porridge-detail-banner-2520x1080.png",
     time: "12 min",
     servings: "1 bowl",
     category: "cacao",
@@ -205,7 +211,8 @@ export const recipes = [
     title: "Ruby Preserve Cheese Board",
     description:
       "A simple, elegant cheese board centred around Ruby & Cacao Preserve. The tart hibiscus and rich cacao pair beautifully with aged cheese, nuts and crackers.",
-    image: "/images/products/ruby-cacao-preserve-detail.jpg",
+    image: "/images/recipes/ruby-preserve-cheese-board-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/ruby-preserve-cheese-board-detail-banner-2520x1080.png",
     time: "15 min",
     servings: "4 servings",
     category: "cacao",
@@ -235,7 +242,8 @@ export const recipes = [
     title: "The Evening Wind-Down",
     description:
       "A three-step ritual for the end of the day, built around a cup of Blue Moon. Screen off, kettle on, intention set.",
-    image: "/images/products/blue-moon-blue-pea-spiced-tea.jpg",
+    image: "/images/recipes/the-evening-wind-down-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/the-evening-wind-down-detail-banner-2520x1080.png",
     time: "20 min",
     servings: "1 person",
     category: "ritual",
@@ -264,7 +272,8 @@ export const recipes = [
     title: "Weekend Morning Ritual",
     description:
       "A slow Saturday or Sunday built around a tall glass of Ruby Radiance. No rush, no routine  - just a bright start and a proper breakfast.",
-    image: "/images/products/ruby-radiance-hibiscus-berry-green-tea.jpg",
+    image: "/images/recipes/weekend-morning-ritual-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/weekend-morning-ritual-detail-banner-2520x1080.png",
     time: "30 min",
     servings: "1 person",
     category: "ritual",
@@ -293,7 +302,8 @@ export const recipes = [
     title: "The Tea Ceremony for One",
     description:
       "A mindful solo tea session with Silver Serenity white tea. Three steeps, no distractions, full attention on the cup.",
-    image: "/images/products/silver-serenity-indian-silver-needle-white-tea.jpg",
+    image: "/images/recipes/the-tea-ceremony-for-one-listing-card-1536x1152.png",
+    detailImage: "/images/recipes/the-tea-ceremony-for-one-detail-banner-2520x1080.png",
     time: "25 min",
     servings: "1 person",
     category: "ritual",
